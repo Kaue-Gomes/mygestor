@@ -1,0 +1,85 @@
+[2025-05-27 00:50:48] PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'data_atualizacao' in 'field list' | ID: 37
+[2025-05-27 00:52:51] PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'data_atualizacao' in 'field list' | ID: 37 | SQL: 
+        UPDATE clientes SET
+            nome = :nome,
+            email = :email,
+            cpf = :cpf,
+            rg = :rg,
+            numero = :telefone,
+            avaliacao = :avaliacao,
+            como_conheceu = :como_conheceu,
+            data_atualizacao = NOW()
+        WHERE id = :id
+    
+[2025-05-27 00:56:05] PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'data_atualizacao' in 'field list' | ID: 37 | SQL: 
+        UPDATE clientes SET
+            nome = :nome,
+            email = :email,
+            cpf = :cpf,
+            rg = :rg,
+            numero = :telefone,
+            avaliacao = :avaliacao,
+            como_conheceu = :como_conheceu,
+            data_atualizacao = NOW()
+        WHERE id = :id
+    
+[2025-05-27 00:57:04] PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'data_atualizacao' in 'field list' | ID: 37 | SQL: 
+        UPDATE clientes SET
+            nome = :nome,
+            email = :email,
+            cpf = :cpf,
+            rg = :rg,
+            numero = :telefone,
+            avaliacao = :avaliacao,
+            como_conheceu = :como_conheceu,
+            data_atualizacao = NOW()
+        WHERE id = :id
+    
+[2025-05-27 00:58:04] PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'data_atualizacao' in 'field list' | ID: 35 | SQL: 
+        UPDATE clientes SET
+            nome = :nome,
+            email = :email,
+            cpf = :cpf,
+            rg = :rg,
+            numero = :telefone,
+            avaliacao = :avaliacao,
+            como_conheceu = :como_conheceu,
+            data_atualizacao = NOW()
+        WHERE id = :id
+    
+[2025-05-27 00:58:04] PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'data_atualizacao' in 'field list' | ID: 35 | SQL: 
+        UPDATE clientes SET
+            nome = :nome,
+            email = :email,
+            cpf = :cpf,
+            rg = :rg,
+            numero = :telefone,
+            avaliacao = :avaliacao,
+            como_conheceu = :como_conheceu,
+            data_atualizacao = NOW()
+        WHERE id = :id
+    
+[2025-05-27 01:06:07] PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'data_atualizacao' in 'field list' | ID: 34 | SQL: 
+        UPDATE clientes SET
+            nome = :nome,
+            email = :email,
+            cpf = :cpf,
+            rg = :rg,
+            numero = :telefone,
+            avaliacao = :avaliacao,
+            como_conheceu = :como_conheceu,
+            data_atualizacao = NOW()
+        WHERE id = :id
+    
+[2025-05-27 01:07:55] PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.cliente' doesn't exist | ID: 37 | SQL: 
+        UPDATE cliente SET
+            nome = :nome,
+            email = :email,
+            cpf = :cpf,
+            rg = :rg,
+            numero = :telefone,
+            avaliacao = :avaliacao,
+            como_conheceu = :como_conheceu,
+            data_atualizacao = NOW()
+        WHERE id = :id
+    

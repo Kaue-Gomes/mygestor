@@ -1,0 +1,17 @@
+{
+    "name": "codesk96/mygestordash.codesky.com.br",
+    "autoload": {
+        "psr-4": {
+            "Codesk96\\MygestordashCodeskyComBr\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Kaue gomes"
+        }
+    ],
+    "require": {
+        "dompdf/dompdf": "^3.1",
+        "phpoffice/phpspreadsheet": "^4.4"
+    }
+}

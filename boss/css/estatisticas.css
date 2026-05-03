@@ -1,0 +1,1256 @@
+.metric-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.metric-trend {
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.trend-up {
+    color: var(--success-color);
+}
+
+.trend-down {
+    color: var(--danger-color);
+}
+
+.chart-container {
+    position: relative;
+    box-shadow: var(--card-shadow);
+
+    padding: 1.5rem;
+    height: 450px;
+    min-height: 250px;
+    max-height: none;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: stretch;
+}
+
+.chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.chart-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.chart-container canvas {
+    width: 100% !important;
+    /* height: 100% !important; */
+    max-height: 420px !important;
+    min-height: 0 !important;
+    display: block;
+    position: relative;
+}
+
+/* Corrige rolagem infinita no gráfico específico e aumenta o tamanho para desktop */
+#customerTypeChart {
+    /* height: 100% !important; */
+    max-height: 400px !important;
+}
+
+.data-table {
+    border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow);
+    overflow: hidden;
+}
+
+.table th {
+
+    border: none;
+    font-weight: 600;
+    color: var(--primary-color);
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 1rem;
+}
+
+.table td {
+    border: none;
+    padding: 1rem;
+    vertical-align: middle;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid #f1f5f9;
+    transition: var(--transition);
+}
+
+.table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.performance-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #f1f5f9;
+    transition: var(--transition);
+}
+
+
+.performance-item:last-child {
+    border-bottom: none;
+}
+
+.performance-name {
+    font-weight: 500;
+    color: var(--primary-color);
+}
+
+.performance-value {
+    font-weight: 600;
+    color: var(--secondary-color);
+}
+
+.btn-custom {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: var(--transition);
+    padding: 0.5rem 1rem;
+}
+
+
+
+.progress-custom {
+    height: 8px;
+    border-radius: 4px;
+    background-color: #f1f5f9;
+}
+
+.progress-bar-custom {
+    border-radius: 4px;
+    transition: width 0.6s ease;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.analytics-section {
+    margin-bottom: 2.5rem;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-left: 1rem;
+}
+
+.section-title::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 24px;
+    background: linear-gradient(180deg, var(--secondary-color), var(--accent-color));
+    border-radius: 2px;
+}
+
+.fade-in {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .chart-container {
+        height: 220px;
+        min-height: 120px;
+        padding: 0.5rem;
+    }
+
+    .chart-container canvas {
+        /* height: 100% !important; */
+        max-height: 180px !important;
+    }
+
+    .content {
+        padding: 1rem;
+    }
+
+    .kpi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .metric-value {
+        font-size: 1.5rem;
+    }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.stat-card {
+    background: transparent;
+    border-radius: 12px;
+    box-shadow: none;
+  
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 0;
+    transition: box-shadow 0.2s, transform 0.15s, border-color 0.2s;
+}
+.stat-card:hover {
+    box-shadow: 0 2px 8px 0 rgba(59, 130, 246, 0.06);
+    transform: translateY(-2px) scale(1.01);
+    border-color: #e2e8f0;
+}
+.stat-card .card-body {
+    padding: 1.1rem 1rem 0.8rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+.stat-card .kpi-top-bar {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    margin-bottom: 0.7rem;
+}
+.stat-card .kpi-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    background: linear-gradient(135deg, #f1f5f9 60%, #e0e7ef 100%);
+    box-shadow: 0 1px 4px 0 rgba(59, 130, 246, 0.04);
+}
+.stat-card .metric-label {
+    font-size: 0.82rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.1rem;
+}
+.stat-card .metric-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.05rem;
+}
+.stat-card .metric-trend {
+    font-size: 0.82rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.15rem 0.5rem;
+    border-radius: 12px;
+    background: #f1f5f9;
+    margin-left: 0.3rem;
+}
+.stat-card .trend-up {
+    color: #10b981;
+    background: #e6f9f1;
+}
+.stat-card .trend-down {
+    color: #ef4444;
+    background: #fde8e8;
+}
+.stat-card .progress-custom {
+    height: 6px;
+    border-radius: 3px;
+    background-color: #f1f5f9;
+    margin-top: 0.4rem;
+}
+.stat-card .progress-bar-custom {
+    border-radius: 3px;
+    transition: width 0.6s ease;
+}
+.stat-card .kpi-meta {
+    font-size: 0.80rem;
+    color: #94a3b8;
+    margin-top: 0.3rem;
+}
+/* Borda superior colorida para cada card */
+.stat-card.kpi-receita::before,
+.stat-card.kpi-vendas::before,
+.stat-card.kpi-leads::before,
+.stat-card.kpi-ticket::before,
+.stat-card.kpi-tempo::before,
+.stat-card.kpi-margem::before {
+    content: '';
+    display: block;
+    height: 4px;
+    width: 100%;
+    position: absolute;
+    top: 0; left: 0;
+    border-radius: 12px 12px 0 0;
+}
+.stat-card.kpi-receita::before { background: linear-gradient(90deg, #3b82f6, #06b6d4); }
+.stat-card.kpi-vendas::before { background: linear-gradient(90deg, #10b981, #3b82f6); }
+.stat-card.kpi-leads::before { background: linear-gradient(90deg, #06b6d4, #8b5cf6); }
+.stat-card.kpi-ticket::before { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+.stat-card.kpi-tempo::before { background: linear-gradient(90deg, #06b6d4, #3b82f6); }
+.stat-card.kpi-margem::before { background: linear-gradient(90deg, #10b981, #f59e0b); }
+@media (max-width: 768px) {
+    .kpi-grid {
+        grid-template-columns: 1fr;
+        gap: 0.7rem;
+    }
+    .stat-card .card-body {
+        padding: 0.7rem 0.6rem 0.6rem 0.6rem;
+    }
+    .stat-card .kpi-icon {
+        width: 24px;
+        height: 24px;
+        font-size: 0.95rem;
+    }
+    .stat-card .metric-value {
+        font-size: 0.95rem;
+    }
+}
+/* Estilos modernos para o modal de detalhes do cliente */
+#modalDetalhesCliente .modal-dialog {
+    max-width: 1000px;
+}
+
+/* Header do cliente */
+.client-header-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 20px;
+    padding: 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+}
+
+.client-avatar {
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-right: 25px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.client-info h4 {
+    color: white;
+    font-weight: 600;
+}
+
+.client-stats {
+    display: flex;
+    gap: 20px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* Cards modernos */
+.modern-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.modern-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.modern-card .card-header {
+   
+    border-bottom: 1px solid #f0f0f0;
+    padding: 20px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-right: 15px;
+}
+
+.header-badge {
+    background: #f8f9fa;
+    color: #6c757d;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.modern-card .card-body {
+    padding: 25px;
+}
+
+/* Informações pessoais */
+.info-group {
+    margin-bottom: 20px;
+}
+
+.info-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+.info-value {
+    font-size: 15px;
+    font-weight: 500;
+   
+}
+
+.address-card {
+   
+    border-radius: 10px;
+    padding: 15px;
+    border-left: 4px solid #007bff;
+}
+
+.address-line {
+    margin-bottom: 5px;
+   
+}
+
+/* Grid de veículos */
+.vehicles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.vehicle-card {
+   
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.vehicle-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.vehicle-image-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.vehicle-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.vehicle-image:hover {
+    transform: scale(1.05);
+}
+
+.image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    color: white;
+    font-size: 24px;
+}
+
+.vehicle-image-container:hover .image-overlay {
+    opacity: 1;
+}
+
+.vehicle-info {
+    padding: 20px;
+}
+
+.vehicle-title {
+    font-size: 18px;
+    font-weight: 600;
+    
+    margin-bottom: 15px;
+}
+
+.detail-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    color: #6c757d;
+}
+
+.detail-row i {
+    width: 20px;
+    margin-right: 10px;
+    color: #007bff;
+}
+
+/* Card do vendedor */
+.seller-card {
+    display: flex;
+    align-items: center;
+    background: #f8f9fa;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.seller-avatar {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #17a2b8, #138496);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.seller-name {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.detail-item i {
+    width: 18px;
+    margin-right: 8px;
+    color: #17a2b8;
+}
+
+/* Resumo estatístico moderno */
+.stats-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.stat-card-modern {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f0f0f0;
+    transition: all 0.3s ease;
+}
+
+.stat-card-modern:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.stat-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-right: 15px;
+}
+
+.stat-number {
+    font-size: 20px;
+    font-weight: 700;
+    color: #2c3e50;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 4px;
+}
+
+/* Timeline de compras */
+.purchases-timeline {
+    position: relative;
+}
+
+.purchase-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.purchase-item:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 18px;
+    top: 40px;
+    width: 2px;
+    height: 30px;
+    background: #e9ecef;
+}
+
+.purchase-number {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, #ffc107, #/* Estilos modernos para o modal de detalhes do cliente */
+#modalDetalhesCliente .modal-dialog {
+    max-width: 1000px;
+}
+
+/* Header do cliente */
+.client-header-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 20px;
+    padding: 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+}
+
+.client-avatar {
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-right: 25px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.client-info h4 {
+    color: white;
+    font-weight: 600;
+}
+
+.client-stats {
+    display: flex;
+    gap: 20px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* Cards modernos */
+.modern-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.modern-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.modern-card .card-header {
+    background: white;
+    border-bottom: 1px solid #f0f0f0;
+    padding: 20px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-right: 15px;
+}
+
+.header-badge {
+    background: #f8f9fa;
+    color: #6c757d;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.modern-card .card-body {
+    padding: 25px;
+}
+
+/* Informações pessoais */
+.info-group {
+    margin-bottom: 20px;
+}
+
+.info-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+.info-value {
+    font-size: 15px;
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+.address-card {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 15px;
+    border-left: 4px solid #007bff;
+}
+
+.address-line {
+    margin-bottom: 5px;
+    color: #495057;
+}
+
+/* Grid de veículos */
+.vehicles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.vehicle-card {
+    background: #f8f9fa;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.vehicle-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.vehicle-image-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.vehicle-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.vehicle-image:hover {
+    transform: scale(1.05);
+}
+
+.image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    color: white;
+    font-size: 24px;
+}
+
+.vehicle-image-container:hover .image-overlay {
+    opacity: 1;
+}
+
+.vehicle-info {
+    padding: 20px;
+}
+
+.vehicle-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.detail-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    color: #6c757d;
+}
+
+.detail-row i {
+    width: 20px;
+    margin-right: 10px;
+    color: #007bff;
+}
+
+/* Card do vendedor */
+.seller-card {
+    display: flex;
+    align-items: center;
+    background: #f8f9fa;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.seller-avatar {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #17a2b8, #138496);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.seller-name {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.detail-item i {
+    width: 18px;
+    margin-right: 8px;
+    color: #17a2b8;
+}
+
+/* Resumo estatístico moderno */
+.stats-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.stat-card-modern {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f0f0f0;
+    transition: all 0.3s ease;
+}
+
+.stat-card-modern:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.stat-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    margin-right: 15px;
+}
+
+.stat-number {
+    font-size: 20px;
+    font-weight: 700;
+    color: #2c3e50;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 4px;
+}
+
+/* Timeline de compras */
+.purchases-timeline {
+    position: relative;
+}
+
+.purchase-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.purchase-item:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 18px;
+    top: 40px;
+    width: 2px;
+    height: 30px;
+    background: #e9ecef;
+}
+
+.purchase-number {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, #ffc107, #fd7e14);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.purchase-content {
+    flex: 1;
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 15px 20px;
+    border-left: 4px solid #ffc107;
+}
+
+.purchase-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.purchase-value {
+    font-size: 18px;
+    font-weight: 700;
+    color: #28a745;
+}
+
+.purchase-date {
+    color: #6c757d;
+    font-size: 14px;
+}
+
+/* Estados vazios */
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #6c757d;
+}
+
+.empty-icon {
+    width: 80px;
+    height: 80px;
+    background: #f8f9fa;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 32px;
+    color: #dee2e6;
+}
+
+.empty-state h6 {
+    color: #495057;
+    margin-bottom: 10px;
+}
+
+/* Loading personalizado */
+.loading-container {
+    position: relative;
+    width: 60px;
+    height: 60px;
+}
+
+.loading-spinner {
+    width: 60px;
+    height: 60px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #007bff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Modal de preview de imagem */
+#imagePreviewModal .modal-content {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+#imagePreviewModal .modal-body {
+    position: relative;
+}
+
+#imagePreviewModal img {
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+
+#imagePreviewModal .btn-close {
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    opacity: 0.8;
+}
+
+#imagePreviewModal .btn-close:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* Cores dos ícones dos headers */
+.bg-primary {
+    background: linear-gradient(135deg, #007bff, #0056b3) !important;
+}
+
+.bg-success {
+    background: linear-gradient(135deg, #28a745, #1e7e34) !important;
+}
+
+.bg-info {
+    background: linear-gradient(135deg, #17a2b8, #138496) !important;
+}
+
+.bg-warning {
+    background: linear-gradient(135deg, #ffc107, #e0a800) !important;
+}
+
+/* Responsividade aprimorada */
+@media (max-width: 768px) {
+    #modalDetalhesCliente .modal-dialog {
+        margin: 10px;
+        max-width: calc(100% - 20px);
+    }
+    
+    .client-header-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 20px;
+    }
+    
+    .client-avatar {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    
+    .client-stats {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .vehicles-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-summary {
+        grid-template-columns: 1fr;
+    }
+    
+    .purchase-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .purchase-value {
+        margin-bottom: 8px;
+    }
+    
+    .modern-card .card-header {
+        padding: 15px 20px;
+    }
+    
+    .modern-card .card-body {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .client-stats {
+        gap: 10px;
+    }
+    
+    .stat-item {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+    
+    .purchase-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .purchase-number {
+        margin-bottom: 10px;
+        margin-right: 0;
+    }
+    
+    .purchase-item:not(:last-child)::after {
+        display: none;
+    }
+}
+
+/* Melhorias gerais */
+.modern-card .card-header h6 {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* Animações suaves */
+* {
+    transition: all 0.2s ease;
+}
+
+/* Scrollbar personalizada */
+#modalDetalhesCliente .modal-body::-webkit-scrollbar {
+    width: 8px;
+}
+
+#modalDetalhesCliente .modal-body::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+#modalDetalhesCliente .modal-body::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    border-radius: 10px;
+}
+
+#modalDetalhesCliente .modal-body::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #0056b3, #004085);
+}
+
+/* Hover effects aprimorados */
+.vehicle-card:hover .vehicle-title {
+    color: #007bff;
+}
+
+.seller-card:hover {
+    background: #e9ecef;
+}
+
+.seller-card:hover .seller-avatar {
+    transform: scale(1.05);
+}

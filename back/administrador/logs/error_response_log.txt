@@ -1,0 +1,68 @@
+[2025-06-21 10:45:54] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:46:09] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:46:24] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:46:31] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:46:47] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:47:02] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:47:17] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:47:20] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:47:35] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:47:49] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:47:51] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:48:06] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:48:21] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:48:36] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:48:51] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:49:10] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '\/\/ Adicionado nome do vendedor\r\n            FROM vendas v\r\n            INNER JOI' at line 20"
+}
+[2025-06-21 10:49:43] {
+    "error": true,
+    "message": "SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.usuarios' doesn't exist"
+}

@@ -1,0 +1,429 @@
+
+[2025-07-03 13:24:04] [128.201.122.237] Veículo ID 34 carregado com sucesso.
+[2025-07-03 13:27:05] [128.201.122.237] Dados recebidos: Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-03 13:27:12] [128.201.122.237] Dados recebidos: Array
+(
+    [acao] => editar
+    [id] => 34
+    [modelo] => XRE 190 ADVENTURE
+    [marca] => Honda
+    [ano] => 2021
+    [valor_compra] => 19000.00
+    [valor_venda] => 21000.00
+    [km] => 40000
+    [cor] => Preta
+    [combustivel] => FLEX
+    [tipo] => moto
+    [status] => NAO VENDIDO
+    [placa] => WAE-1112
+    [observacoes] => 
+)
+
+[2025-07-03 13:27:12] [128.201.122.237] Veículo 34 atualizado.
+[2025-07-03 13:38:27] [128.201.122.237] Dados recebidos: Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-03 13:38:37] [128.201.122.237] Dados recebidos: Array
+(
+    [acao] => editar
+    [id] => 34
+    [modelo] => XRE 190 ADVENTURE
+    [marca] => Honda
+    [ano] => 2021
+    [valor_compra] => 19000.00
+    [valor_venda] => 21000.00
+    [km] => 40000
+    [cor] => Preta
+    [combustivel] => FLEX
+    [tipo] => moto
+    [status] => NAO VENDIDO
+    [placa] => WAE-1112
+    [observacoes] => 
+)
+
+[2025-07-03 13:38:37] [128.201.122.237] Executando SQL: UPDATE veiculo SET
+        modelo        = :modelo,
+        marca         = :marca,
+        ano           = :ano,
+        valor_compra  = :valor_compra,
+        valor_venda   = :valor_venda,
+        km            = :km,
+        cor           = :cor,
+        combustivel   = :combustivel,
+        tipo          = :tipo,
+        status        = :status,
+        placa         = :placa,
+        comentario    = :comentario,
+        foto          = :foto,
+        atualizado_em = NOW()
+      WHERE id = :id
+[2025-07-03 13:38:37] [128.201.122.237] Parâmetros: Array
+(
+    [:modelo] => XRE 190 ADVENTURE
+    [:marca] => Honda
+    [:ano] => 2021
+    [:valor_compra] => 19000.00
+    [:valor_venda] => 21000.00
+    [:km] => 40000
+    [:cor] => Preta
+    [:combustivel] => FLEX
+    [:tipo] => moto
+    [:status] => NAO VENDIDO
+    [:placa] => WAE-1112
+    [:comentario] => 
+    [:foto] => 
+    [:id] => 34
+)
+
+[2025-07-03 13:38:37] [128.201.122.237] Veículo 34 atualizado.
+[2025-07-03 14:09:11] [128.201.122.237] Dados recebidos: Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-03 14:09:31] [128.201.122.237] Dados recebidos: Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-03 14:10:34] [128.201.122.237] Dados recebidos: Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-03 14:16:15] [128.201.122.237] Dados recebidos: Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-03 14:16:23] [128.201.122.237] Dados recebidos: Array
+(
+    [acao] => editar
+    [id] => 34
+    [modelo] => XRE 190 ADVENTURE
+    [marca] => Honda
+    [ano] => 2021
+    [valor_compra] => 19000.00
+    [valor_venda] => 21000.00
+    [km] => 40000
+    [cor] => Preta
+    [combustivel] => FLEX
+    [tipo] => moto
+    [status] => NAO VENDIDO
+    [placa] => WAE-1112
+    [observacoes] => 
+)
+
+[2025-07-03 14:16:23] [128.201.122.237] Executando SQL: UPDATE veiculo SET
+        modelo        = :modelo,
+        marca         = :marca,
+        ano           = :ano,
+        valor_compra  = :valor_compra,
+        valor_venda   = :valor_venda,
+        km            = :km,
+        cor           = :cor,
+        combustivel   = :combustivel,
+        tipo          = :tipo,
+        status        = :status,
+        placa         = :placa,
+        comentario    = :comentario,
+        foto          = :foto,
+        atualizado_em = NOW()
+      WHERE id = :id
+[2025-07-03 14:16:23] [128.201.122.237] Parâmetros: Array
+(
+    [:modelo] => XRE 190 ADVENTURE
+    [:marca] => Honda
+    [:ano] => 2021
+    [:valor_compra] => 19000.00
+    [:valor_venda] => 21000.00
+    [:km] => 40000
+    [:cor] => Preta
+    [:combustivel] => FLEX
+    [:tipo] => moto
+    [:status] => NAO VENDIDO
+    [:placa] => WAE-1112
+    [:comentario] => 
+    [:foto] => 
+    [:id] => 34
+)
+
+[2025-07-03 14:16:23] [128.201.122.237] Veículo 34 atualizado.
+[2025-07-03 14:25:12] [128.201.122.237] Dados recebidos: Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-03 14:25:23] [128.201.122.237] Dados recebidos: Array
+(
+    [acao] => editar
+    [id] => 34
+    [modelo] => XRE 190 ADVENTURE
+    [marca] => Honda
+    [ano] => 2021
+    [valor_compra] => 19000.00
+    [valor_venda] => 21000.00
+    [km] => 40000
+    [cor] => Preta
+    [combustivel] => FLEX
+    [tipo] => moto
+    [status] => NAO VENDIDO
+    [placa] => WAE-1112
+    [comentario] => 
+    [remover_foto] => 1
+)
+
+[2025-07-03 14:25:23] [128.201.122.237] Foto enviada com sucesso: https://mygestordash.codesky.com.br/back/uploads/veiculo_6866bd03ec0fc.jpg
+[2025-07-03 14:25:23] [128.201.122.237] Foto removida a pedido do usuário.
+[2025-07-03 14:25:23] [128.201.122.237] Executando SQL: UPDATE veiculo SET
+        modelo        = :modelo,
+        marca         = :marca,
+        ano           = :ano,
+        valor_compra  = :valor_compra,
+        valor_venda   = :valor_venda,
+        km            = :km,
+        cor           = :cor,
+        combustivel   = :combustivel,
+        tipo          = :tipo,
+        status        = :status,
+        placa         = :placa,
+        comentario    = :comentario,
+        foto          = :foto,
+        atualizado_em = NOW()
+      WHERE id = :id
+[2025-07-03 14:25:23] [128.201.122.237] Parâmetros: Array
+(
+    [:modelo] => XRE 190 ADVENTURE
+    [:marca] => Honda
+    [:ano] => 2021
+    [:valor_compra] => 19000.00
+    [:valor_venda] => 21000.00
+    [:km] => 40000
+    [:cor] => Preta
+    [:combustivel] => FLEX
+    [:tipo] => moto
+    [:status] => NAO VENDIDO
+    [:placa] => WAE-1112
+    [:comentario] => 
+    [:foto] => 
+    [:id] => 34
+)
+
+[2025-07-03 14:25:23] [128.201.122.237] Veículo 34 atualizado.
+[2025-07-03 14:43:18] [128.201.122.237] Dados recebidos (JSON): Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-03 14:43:27] [128.201.122.237] Dados recebidos (multipart/form-data): Array
+(
+    [acao] => editar
+    [id] => 34
+    [modelo] => XRE 190 ADVENTURE
+    [marca] => Honda
+    [ano] => 2021
+    [valor_compra] => 19000.00
+    [valor_venda] => 21000.00
+    [km] => 40000
+    [cor] => Preta
+    [combustivel] => FLEX
+    [tipo] => moto
+    [status] => NAO VENDIDO
+    [placa] => WAE-1112
+    [comentario] => 
+)
+
+[2025-07-03 14:43:27] [128.201.122.237] Arquivos recebidos: Array
+(
+    [foto] => Array
+        (
+            [name] => xre190adv.jpg
+            [full_path] => xre190adv.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpWJvlQn
+            [error] => 0
+            [size] => 121114
+        )
+
+)
+
+[2025-07-03 14:43:27] [128.201.122.237] Arquivo de foto recebido: Array
+(
+    [name] => xre190adv.jpg
+    [full_path] => xre190adv.jpg
+    [type] => image/jpeg
+    [tmp_name] => /tmp/phpWJvlQn
+    [error] => 0
+    [size] => 121114
+)
+
+[2025-07-03 14:43:27] [128.201.122.237] Foto enviada com sucesso: https://mygestordash.codesky.com.br/back/uploads/veiculo_6866c13f2c88f.jpg
+[2025-07-03 14:43:27] [128.201.122.237] Executando SQL: UPDATE veiculo SET
+        modelo        = :modelo,
+        marca         = :marca,
+        ano           = :ano,
+        valor_compra  = :valor_compra,
+        valor_venda   = :valor_venda,
+        km            = :km,
+        cor           = :cor,
+        combustivel   = :combustivel,
+        tipo          = :tipo,
+        status        = :status,
+        placa         = :placa,
+        comentario    = :comentario,
+        foto          = :foto,
+        atualizado_em = NOW()
+      WHERE id = :id
+[2025-07-03 14:43:27] [128.201.122.237] Parâmetros: Array
+(
+    [:modelo] => XRE 190 ADVENTURE
+    [:marca] => Honda
+    [:ano] => 2021
+    [:valor_compra] => 19000.00
+    [:valor_venda] => 21000.00
+    [:km] => 40000
+    [:cor] => Preta
+    [:combustivel] => FLEX
+    [:tipo] => moto
+    [:status] => NAO VENDIDO
+    [:placa] => WAE-1112
+    [:comentario] => 
+    [:foto] => https://mygestordash.codesky.com.br/back/uploads/veiculo_6866c13f2c88f.jpg
+    [:id] => 34
+)
+
+[2025-07-03 14:43:27] [128.201.122.237] Veículo 34 atualizado.
+[2025-07-03 14:47:16] [128.201.122.237] Dados recebidos (JSON): Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-03 14:47:29] [128.201.122.237] Dados recebidos (multipart/form-data): Array
+(
+    [acao] => editar
+    [id] => 34
+    [modelo] => XRE 190 ADVENTURE
+    [marca] => Honda
+    [ano] => 2021
+    [valor_compra] => 19000.00
+    [valor_venda] => 21000.00
+    [km] => 40000
+    [cor] => Preta
+    [combustivel] => FLEX
+    [tipo] => moto
+    [status] => NAO VENDIDO
+    [placa] => WAE-1112
+    [comentario] => 
+)
+
+[2025-07-03 14:47:29] [128.201.122.237] Arquivos recebidos: Array
+(
+    [foto] => Array
+        (
+            [name] => xre190adv.jpg
+            [full_path] => xre190adv.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpP0hbHm
+            [error] => 0
+            [size] => 121114
+        )
+
+)
+
+[2025-07-03 14:47:29] [128.201.122.237] Arquivo de foto recebido: Array
+(
+    [name] => xre190adv.jpg
+    [full_path] => xre190adv.jpg
+    [type] => image/jpeg
+    [tmp_name] => /tmp/phpP0hbHm
+    [error] => 0
+    [size] => 121114
+)
+
+[2025-07-03 14:47:29] [128.201.122.237] Foto enviada com sucesso: uploads/veiculo_6866c23148ab8.jpg
+[2025-07-03 14:47:29] [128.201.122.237] Executando SQL: UPDATE veiculo SET
+        modelo        = :modelo,
+        marca         = :marca,
+        ano           = :ano,
+        valor_compra  = :valor_compra,
+        valor_venda   = :valor_venda,
+        km            = :km,
+        cor           = :cor,
+        combustivel   = :combustivel,
+        tipo          = :tipo,
+        status        = :status,
+        placa         = :placa,
+        comentario    = :comentario,
+        foto          = :foto,
+        atualizado_em = NOW()
+      WHERE id = :id
+[2025-07-03 14:47:29] [128.201.122.237] Parâmetros: Array
+(
+    [:modelo] => XRE 190 ADVENTURE
+    [:marca] => Honda
+    [:ano] => 2021
+    [:valor_compra] => 19000.00
+    [:valor_venda] => 21000.00
+    [:km] => 40000
+    [:cor] => Preta
+    [:combustivel] => FLEX
+    [:tipo] => moto
+    [:status] => NAO VENDIDO
+    [:placa] => WAE-1112
+    [:comentario] => 
+    [:foto] => uploads/veiculo_6866c23148ab8.jpg
+    [:id] => 34
+)
+
+[2025-07-03 14:47:29] [128.201.122.237] Veículo 34 atualizado.
+[2025-07-03 14:50:06] [128.201.122.237] Dados recebidos (JSON): Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-03 15:13:40] [128.201.122.237] Dados recebidos (JSON): Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-03 15:14:04] [128.201.122.237] Dados recebidos (JSON): Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-03 15:14:53] [128.201.122.237] Dados recebidos (JSON): Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-16 17:35:26] [177.44.182.160] Dados recebidos (JSON): Array
+(
+    [acao] => buscar
+    [id] => 34
+)
+
+[2025-07-17 08:39:19] [128.201.122.237] Dados recebidos (JSON): Array
+(
+    [acao] => buscar
+    [id] => 31
+)
+

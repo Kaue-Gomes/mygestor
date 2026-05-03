@@ -1,0 +1,525 @@
+[2025-05-28 20:00:18] Requisição recebida. Filtro: mes | IP: 170.231.58.17
+[2025-05-28 20:04:52] Requisição recebida. Filtro: mes | IP: 170.231.58.17
+[2025-05-28 20:11:35] Requisição recebida. Filtro: mes | IP: 170.231.58.17
+[2025-05-28 20:11:35] Resposta enviada com sucesso: {"total_vendas":1,"receita_total":"80.000,00","meta_vendas":10,"meta_receita":"500.000,00","porcentagem_meta_vendas":10,"porcentagem_meta_receita":16}
+[2025-05-28 20:16:31] Requisição recebida. Filtro: mes | IP: 170.231.58.17
+[2025-05-28 20:16:31] Resposta enviada com sucesso: {"total_vendas":1,"receita_total":"80.000,00","meta_vendas":10,"meta_receita":"500.000,00","porcentagem_meta_vendas":10,"porcentagem_meta_receita":16}
+[2025-05-28 20:19:42] Requisição recebida. Filtro: mes | IP: 170.231.58.17
+[2025-05-28 20:19:42] Resposta enviada com sucesso: {"total_vendas":1,"receita_total":"80.000,00","meta_vendas":10,"meta_receita":"500.000,00","porcentagem_meta_vendas":10,"porcentagem_meta_receita":16}
+[2025-05-28 20:22:08] Requisição recebida. Filtro: mes | IP: 170.231.58.17
+[2025-05-28 20:22:08] Resposta enviada com sucesso: {"total_vendas":1,"receita_total":"80.000,00","meta_vendas":10,"meta_receita":"500.000,00","porcentagem_meta_vendas":10,"porcentagem_meta_receita":16}
+[2025-05-28 20:22:10] Requisição recebida. Filtro: mes | IP: 170.231.58.17
+[2025-05-28 20:22:10] Resposta enviada com sucesso: {"total_vendas":1,"receita_total":"80.000,00","meta_vendas":10,"meta_receita":"500.000,00","porcentagem_meta_vendas":10,"porcentagem_meta_receita":16}
+[2025-05-28 20:32:47] Requisição recebida. Filtro: mes | ID: IN37341 | IP: 170.231.58.17
+[2025-05-28 20:32:47] Requisição recebida. Filtro: mes | ID: IN37341 | IP: 170.231.58.17
+[2025-05-29 13:01:38] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 13:01:51] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 13:04:04] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 13:04:04] Resposta para ID 2: {"total_vendas":0,"receita_total":"0,00","meta_vendas":10,"meta_receita":"0,00","porcentagem_meta_vendas":0,"porcentagem_meta_receita":0,"debug":{"sql_vendas":"SELECT COUNT(*) AS total_vendas, \r\n                   COALESCE(SUM(valor), 0) AS receita_total \r\n            FROM vendas \r\n            WHERE id = :id\r\n              AND data_venda BETWEEN :data_inicio AND :data_fim","params_vendas":{":id":2,":data_inicio":"2025-05-01",":data_fim":"2025-05-29"},"sql_meta":"SELECT meta_vendas, meta_receita \r\n                 FROM metas \r\n                 WHERE periodo = :periodo \r\n                   AND id = :id \r\n                 LIMIT 1","params_meta":{":periodo":"2025-05",":id":2},"data_inicio":"2025-05-01","data_fim":"2025-05-29","periodo_meta":"2025-05"}}
+[2025-05-29 13:06:13] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 13:06:13] Resposta para ID 2: {"total_vendas":0,"receita_total":"0,00","meta_vendas":10,"meta_receita":"0,00","porcentagem_meta_vendas":0,"porcentagem_meta_receita":0,"debug":{"sql_vendas":"SELECT COUNT(*) AS total_vendas, \r\n                   COALESCE(SUM(valor), 0) AS receita_total \r\n            FROM vendas \r\n            WHERE id = :id\r\n              AND data_venda BETWEEN :data_inicio AND :data_fim","params_vendas":{":id":2,":data_inicio":"2025-05-01",":data_fim":"2025-05-29"},"sql_meta":"SELECT meta_vendas, meta_receita \r\n                 FROM metas \r\n                 WHERE periodo = :periodo \r\n                   AND id = :id \r\n                 LIMIT 1","params_meta":{":periodo":"2025-05",":id":2},"data_inicio":"2025-05-01","data_fim":"2025-05-29","periodo_meta":"2025-05"}}
+[2025-05-29 13:20:57] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:20:33] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:35:34] Recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:35:35] Recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:35:36] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:35:38] Recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:35:42] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:39:12] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:40:40] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:43:48] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:44:51] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:47:33] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:47:59] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:48:47] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:49:34] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:51:49] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:56:09] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 15:56:09] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:03:14] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:03:15] Recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:04:21] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:04:21] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:06:44] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:06:44] Vendas recentes recebido -> ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:10:45] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:10:45] Vendas recentes recebido -> ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:14:58] Vendas recentes recebido -> ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:14:58] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:18:26] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:18:26] Vendas recentes recebido -> ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:31:51] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 16:31:51] Vendas recentes recebido -> ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 22:33:04] Vendas recentes recebido -> ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 22:33:04] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 22:45:04] Requisição -> ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 22:45:04] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 22:53:54] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 22:53:54] ID OK -> Base64: Mg== | Decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 22:57:07] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 22:57:07] ID OK -> Base64: Mg== | Decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:05:29] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:05:29] ID OK -> Base64: Mg== | Decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:08:53] ID OK -> Base64: Mg== | Decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:08:53] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:09:01] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:09:01] ID OK -> Base64: Mg== | Decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:12:44] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:12:44] ID OK -> Base64: Mg== | Decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:15:15] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:19:56] Iniciando requisição. IP: 170.231.58.17 | GET: {"id":"${Mg==}","filtro":"${filtro}"}
+[2025-05-29 23:20:05] Iniciando requisição. IP: 170.231.58.17 | GET: {"id":"Mg==","filtro":"mes"}
+[2025-05-29 23:20:05] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:22:43] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:22:43] Iniciando requisição. IP: 170.231.58.17 | GET: {"id":"Mg==","filtro":"mes"}
+[2025-05-29 23:23:08] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:23:08] Iniciando requisição. IP: 170.231.58.17 | GET: {"id":"Mg==","filtro":"mes"}
+[2025-05-29 23:29:51] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-29 23:29:51] Iniciando requisição. IP: 170.231.58.17 | GET: {"id":"Mg==","filtro":"mes"}
+[2025-05-29 23:30:02] Iniciando requisição. IP: 170.231.58.17 | GET: {"id":"${Mg==}","filtro":"${filtro}"}
+[2025-05-29 23:30:31] Iniciando requisição. IP: 170.231.58.17 | GET: {"id":"Mg==","filtro":"mes"}
+[2025-05-29 23:32:43] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 00:18:41] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 00:20:48] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 00:21:52] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 00:31:11] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 00:35:02] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 00:37:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 00:46:32] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 12:19:43] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 12:28:11] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 12:36:06] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 12:36:19] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 12:47:59] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 12:49:04] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 12:53:29] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 12:54:13] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 12:55:15] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 12:56:17] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 12:57:33] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 12:59:51] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 13:04:09] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 13:10:36] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 13:14:17] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 13:20:34] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 13:20:44] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 13:20:51] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-05-30 13:21:05] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:04:39] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:04:46] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:04:47] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:04:47] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:04:48] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:05:16] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:09:50] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:09:52] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:10:03] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:16:53] Resumo recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:21:16] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:21:38] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:22:02] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:23:59] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:28:38] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:29:27] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:29:31] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:29:40] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:29:58] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:31:32] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:32:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:35:38] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:44:43] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:45:06] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:49:51] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:53:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:55:48] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 14:56:12] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-02 19:07:30] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-02 19:21:15] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 09:31:42] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 09:37:01] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 09:45:33] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 09:46:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 09:48:25] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 09:48:32] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 09:50:50] Resumo recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 09:58:52] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 09:58:53] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 09:59:39] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 09:59:43] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:04:01] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:04:07] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:04:14] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:06:18] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:07:07] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:11:23] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:11:28] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:12:44] Resumo recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:12:49] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:18:09] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:18:17] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:24:40] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:24:45] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:25:47] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:25:54] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:26:04] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:26:09] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:26:14] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:26:32] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:26:43] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:36:09] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:37:48] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:43:29] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:43:34] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:44:13] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 10:52:14] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:01:17] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:09:35] Resumo recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:09:36] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:13:21] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:13:34] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:14:10] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:14:57] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:19:46] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:19:55] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:20:56] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:21:07] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:22:02] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:22:31] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:22:42] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:25:56] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:31:02] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:42:13] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:44:07] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:45:46] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:49:08] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:49:29] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:49:46] Resumo recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:54:05] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:54:17] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:56:47] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:56:52] Resumo recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:57:14] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:57:18] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:57:43] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 13:57:48] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 14:00:35] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 14:04:40] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 14:04:55] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 14:16:08] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 14:16:14] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 14:16:18] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 14:16:37] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 14:16:40] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 14:16:41] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.54
+[2025-06-03 19:39:18] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 19:41:36] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 19:50:29] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 19:52:07] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 19:55:50] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 19:56:32] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 19:58:38] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 19:58:56] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 20:45:09] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 20:45:10] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 20:45:31] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 20:47:28] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 20:49:43] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-03 20:50:22] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 11:09:38] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 11:20:37] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 11:29:03] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 11:29:14] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 12:10:05] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 12:11:06] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 12:13:52] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 12:18:51] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 12:20:24] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 12:25:06] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 12:29:07] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 12:34:47] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 12:39:05] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 12:53:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 12:55:18] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:01:28] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:10:05] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:12:53] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:13:11] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:13:27] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:13:41] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:16:09] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:51:54] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:52:06] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:55:05] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:56:16] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:56:28] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 13:57:06] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 14:02:04] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 14:02:37] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 14:08:48] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 14:09:44] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 14:10:13] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 14:10:14] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 14:11:38] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 14:12:36] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 14:12:48] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 14:16:05] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 14:19:39] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 14:19:40] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-04 18:41:13] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 18:43:20] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 18:43:23] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 18:44:05] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 18:45:46] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 18:46:26] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 18:52:32] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 18:52:35] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 18:55:56] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 18:56:12] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 18:56:26] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 18:56:35] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 18:56:45] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 19:05:40] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 19:06:17] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 19:11:55] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 19:12:26] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 19:12:38] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 19:13:01] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-04 19:55:08] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-05 13:00:58] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-05 13:48:46] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-05 23:38:44] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-05 23:46:51] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-05 23:48:25] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-05 23:48:58] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-05 23:49:00] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-05 23:49:18] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-05 23:49:29] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-05 23:49:57] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-05 23:57:17] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-05 23:59:41] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:01:01] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:01:50] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:03:14] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:08:03] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:08:18] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:09:39] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:11:31] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:11:37] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:14:44] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:18:46] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:19:33] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:20:51] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:22:27] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:39:34] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:42:45] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:49:49] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 00:49:51] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 01:01:03] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 01:04:35] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 01:12:50] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 01:13:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 01:14:32] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 01:16:56] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 01:17:29] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 01:17:53] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 11:59:15] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:00:47] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:02:51] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:03:06] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:05:49] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:13:29] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:15:48] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:20:15] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:26:24] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:29:56] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:31:15] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:31:32] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:31:40] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:39:56] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:41:25] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:45:30] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:49:45] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:49:55] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 12:56:27] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 74.125.215.139
+[2025-06-06 12:56:28] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 66.249.84.140
+[2025-06-06 13:17:52] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 13:33:54] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 13:39:52] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 13:45:31] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 13:45:37] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-06 13:45:37] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 08:49:47] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:04:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:17:18] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:18:12] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:24:33] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:25:10] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:32:26] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:32:35] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:32:42] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:32:47] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:32:50] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:33:01] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:33:08] Resumo recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:33:11] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:34:04] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:36:55] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:42:28] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:43:23] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:43:26] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:43:31] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:51:14] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:52:45] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 09:52:53] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 10:03:39] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 10:15:53] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-09 10:15:56] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 09:38:29] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 09:39:50] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 09:55:16] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 09:55:24] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 09:56:37] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 09:57:35] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 09:58:12] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 09:58:39] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 09:59:01] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 09:59:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 09:59:27] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 09:59:53] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:00:21] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:01:30] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:02:03] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:02:53] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:05:18] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:05:32] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:06:43] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:08:59] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:09:31] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:10:00] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:10:08] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:10:09] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:10:54] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:11:23] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:11:34] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:11:42] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:12:14] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:12:42] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:17:15] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:18:15] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:30:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:34:33] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 10:47:05] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.58.17
+[2025-06-10 18:41:54] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 18:48:17] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 18:48:39] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 18:53:43] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 18:59:25] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:17:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:19:21] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:28:21] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:36:36] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:39:27] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:40:00] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:45:50] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:51:27] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:52:09] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:52:29] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:53:23] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:54:27] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 19:58:05] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 20:30:15] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 20:30:25] Resumo recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 20:30:29] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 20:39:21] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-10 20:40:48] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-11 18:44:39] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-11 18:44:43] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-17 17:52:08] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-17 18:03:43] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-17 19:18:23] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 10:47:44] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 10:51:48] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 10:52:42] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 10:55:55] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 11:17:31] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 11:20:56] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 11:21:11] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 11:22:33] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 11:26:23] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 11:26:35] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 11:27:09] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 11:32:58] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-18 19:29:45] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-18 19:43:34] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-18 19:47:06] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-18 19:48:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-18 19:54:39] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-18 19:55:11] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-18 19:59:14] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-18 19:59:25] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 191.52.225.238
+[2025-06-19 11:08:32] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-19 11:08:35] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-19 11:09:57] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 13:54:23] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 13:54:34] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 14:35:57] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 14:36:49] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 14:38:30] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 14:55:16] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 14:55:36] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 19:01:21] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 19:01:24] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 19:21:05] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 21:29:28] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 21:39:42] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 21:39:47] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 21:40:27] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 21:51:48] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 21:52:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 21:55:18] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 21:56:03] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 22:02:36] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 22:03:16] Resumo recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 22:05:03] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 22:20:12] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 22:20:15] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 22:20:53] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 22:24:25] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-20 22:26:29] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 00:22:08] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:14:29] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:14:59] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:15:58] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:16:18] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:16:39] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:20:33] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:27:15] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:27:34] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:32:00] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:38:31] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:39:43] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:40:58] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-21 10:40:59] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.190
+[2025-06-27 15:43:58] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 128.201.122.237
+[2025-07-03 15:16:53] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 128.201.122.237
+[2025-07-03 15:16:56] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 128.201.122.237
+[2025-07-13 10:04:30] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 128.201.122.237
+[2025-07-13 10:04:32] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 128.201.122.237
+[2025-07-16 17:36:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 177.44.182.160
+[2025-07-16 17:36:49] Resumo recebido -> Filtro: 3meses | ID base64: Mg== | ID decodificado: 2 | IP: 177.44.182.160
+[2025-07-16 17:36:56] Resumo recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 177.44.182.160
+[2025-07-16 18:17:41] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 177.44.182.160
+[2025-07-17 08:39:24] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 128.201.122.237
+[2025-07-27 13:44:57] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 128.201.122.237
+[2025-07-27 13:45:18] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 128.201.122.237
+[2025-07-27 13:46:23] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 128.201.122.237
+[2025-08-01 11:38:50] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.80.81.33
+[2025-08-01 11:39:16] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.80.81.33
+[2025-08-01 11:39:20] Resumo recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 170.80.81.33
+[2025-08-01 12:16:27] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.80.81.33
+[2025-08-01 12:16:30] Resumo recebido -> Filtro: ano | ID base64: Mg== | ID decodificado: 2 | IP: 170.80.81.33
+[2025-08-01 12:22:20] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.80.81.33
+[2025-08-07 15:57:16] Resumo recebido -> Filtro: mes | ID base64: Mg== | ID decodificado: 2 | IP: 170.231.57.162
+[2025-08-10 15:48:41] Resumo recebido -> Filtro: mes | ID base64: Mjk= | ID decodificado: 29 | IP: 170.231.56.120
+[2025-08-10 15:49:00] Resumo recebido -> Filtro: mes | ID base64: Mjk= | ID decodificado: 29 | IP: 170.231.56.120
+[2025-08-10 15:49:20] Resumo recebido -> Filtro: mes | ID base64: Mjk= | ID decodificado: 29 | IP: 170.231.56.120

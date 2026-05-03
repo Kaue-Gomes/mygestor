@@ -1,0 +1,42 @@
+[2025-06-22 11:34:44] Erro: Método não permitido - GET
+[2025-06-22 11:35:34] Erro: Método não permitido - GET
+[2025-06-22 11:43:51] Iniciando processamento para edição do funcionário ID: 2
+[2025-06-22 11:43:51] Processando endereço para funcionário ID: 2
+[2025-06-22 11:43:51] Atualizando endereço existente ID: 4
+[2025-06-22 11:43:51] Atualizando dados principais do funcionário ID: 2
+[2025-06-22 11:43:51] Edição concluída com sucesso para funcionário ID: 2
+[2025-06-22 11:44:06] Iniciando processamento para edição do funcionário ID: 2
+[2025-06-22 11:44:06] Processando upload de foto para funcionário ID: 2
+[2025-06-22 11:44:06] Upload de foto concluído com sucesso. URL: https://mygestordash.codesky.com.br/back/uploads/fiat_uno_branco_1750603446.jpg
+[2025-06-22 11:44:06] Processando endereço para funcionário ID: 2
+[2025-06-22 11:44:06] Atualizando endereço existente ID: 4
+[2025-06-22 11:44:06] Atualizando dados principais do funcionário ID: 2
+[2025-06-22 11:44:06] Edição concluída com sucesso para funcionário ID: 2
+[2025-06-22 16:21:55] Iniciando processamento para edição do funcionário ID: 2
+[2025-06-22 16:21:55] Iniciando processamento para edição do funcionário ID: 2
+[2025-06-22 16:21:55] Processando endereço para funcionário ID: 2
+[2025-06-22 16:21:55] Processando endereço para funcionário ID: 2
+[2025-06-22 16:21:55] Atualizando endereço existente ID: 4
+[2025-06-22 16:21:55] Atualizando endereço existente ID: 4
+[2025-06-22 16:21:55] Atualizando dados principais do funcionário ID: 2
+[2025-06-22 16:21:55] ERRO na edição do funcionário ID: 2 - SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-06-22 16:21:55] StackTrace: #0 /home1/codesk96/mygestordash.codesky.com.br/back/administrador/funcionarios/edicao_funcionario.php(173): PDOStatement->execute(Array)
+#1 {main}
+[2025-06-22 16:21:55] Atualizando dados principais do funcionário ID: 2
+[2025-06-22 16:21:55] ERRO na edição do funcionário ID: 2 - SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-06-22 16:21:55] StackTrace: #0 /home1/codesk96/mygestordash.codesky.com.br/back/administrador/funcionarios/edicao_funcionario.php(173): PDOStatement->execute(Array)
+#1 {main}
+[2025-06-22 16:22:48] Iniciando processamento para edição do funcionário ID: 2
+[2025-06-22 16:22:48] Processando endereço para funcionário ID: 2
+[2025-06-22 16:22:48] Iniciando processamento para edição do funcionário ID: 2
+[2025-06-22 16:22:48] Processando endereço para funcionário ID: 2
+[2025-06-22 16:22:48] Atualizando endereço existente ID: 4
+[2025-06-22 16:22:48] Atualizando dados principais do funcionário ID: 2
+[2025-06-22 16:22:48] ERRO na edição do funcionário ID: 2 - SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-06-22 16:22:48] StackTrace: #0 /home1/codesk96/mygestordash.codesky.com.br/back/administrador/funcionarios/edicao_funcionario.php(173): PDOStatement->execute(Array)
+#1 {main}
+[2025-06-22 16:22:48] Atualizando endereço existente ID: 4
+[2025-06-22 16:22:48] Atualizando dados principais do funcionário ID: 2
+[2025-06-22 16:22:48] ERRO na edição do funcionário ID: 2 - SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-06-22 16:22:48] StackTrace: #0 /home1/codesk96/mygestordash.codesky.com.br/back/administrador/funcionarios/edicao_funcionario.php(173): PDOStatement->execute(Array)
+#1 {main}

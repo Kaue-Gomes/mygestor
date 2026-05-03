@@ -1,0 +1,281 @@
+2025-06-03 09:37:01 - Consulta de metas: SELECT meta_vendas, meta_receita FROM metas WHERE periodo = '2025-06'
+2025-06-03 09:37:01 - Resultado da meta: false
+2025-06-03 09:37:01 - Consulta de progresso: 
+        SELECT COUNT(*) AS total_vendas, COALESCE(SUM(valor), 0) AS total_receita 
+        FROM vendas 
+        WHERE MONTH(data_venda) = MONTH(CURRENT_DATE()) 
+        AND YEAR(data_venda) = YEAR(CURRENT_DATE())
+2025-06-03 09:37:01 - Resultado do progresso: {"total_vendas":0,"total_receita":"0.00"}
+2025-06-03 09:37:02 - Consulta de metas: SELECT meta_vendas, meta_receita FROM metas WHERE periodo = '2025-06'
+2025-06-03 09:37:02 - Resultado da meta: false
+2025-06-03 09:37:02 - Consulta de progresso: 
+        SELECT COUNT(*) AS total_vendas, COALESCE(SUM(valor), 0) AS total_receita 
+        FROM vendas 
+        WHERE MONTH(data_venda) = MONTH(CURRENT_DATE()) 
+        AND YEAR(data_venda) = YEAR(CURRENT_DATE())
+2025-06-03 09:37:02 - Resultado do progresso: {"total_vendas":0,"total_receita":"0.00"}
+2025-06-03 09:46:20 - Consulta de metas: SELECT meta_vendas, meta_receita FROM metas WHERE periodo = '2025-06'
+2025-06-03 09:46:20 - Resultado da meta: false
+2025-06-03 09:46:20 - Consulta de progresso: 
+        SELECT COUNT(*) AS total_vendas, COALESCE(SUM(valor), 0) AS total_receita 
+        FROM vendas 
+        WHERE MONTH(data_venda) = MONTH(CURRENT_DATE()) 
+        AND YEAR(data_venda) = YEAR(CURRENT_DATE())
+2025-06-03 09:46:20 - Resultado do progresso: {"total_vendas":0,"total_receita":"0.00"}
+2025-06-03 09:46:20 - Consulta de metas: SELECT meta_vendas, meta_receita FROM metas WHERE periodo = '2025-06'
+2025-06-03 09:46:20 - Resultado da meta: false
+2025-06-03 09:46:20 - Consulta de progresso: 
+        SELECT COUNT(*) AS total_vendas, COALESCE(SUM(valor), 0) AS total_receita 
+        FROM vendas 
+        WHERE MONTH(data_venda) = MONTH(CURRENT_DATE()) 
+        AND YEAR(data_venda) = YEAR(CURRENT_DATE())
+2025-06-03 09:46:20 - Resultado do progresso: {"total_vendas":0,"total_receita":"0.00"}
+2025-06-03 09:47:19 - Consulta de metas: SELECT meta_vendas, meta_receita FROM metas WHERE periodo = '2025-06'
+2025-06-03 09:47:19 - Resultado da meta: false
+2025-06-03 09:47:19 - Consulta de progresso: 
+        SELECT COUNT(*) AS total_vendas, COALESCE(SUM(valor), 0) AS total_receita 
+        FROM vendas 
+        WHERE MONTH(data_venda) = MONTH(CURRENT_DATE()) 
+        AND YEAR(data_venda) = YEAR(CURRENT_DATE())
+2025-06-03 09:47:19 - Resultado do progresso: {"total_vendas":0,"total_receita":"0.00"}
+2025-06-03 09:48:25 - Consulta de metas: SELECT meta_vendas, meta_receita FROM metas WHERE periodo = '2025-06'
+2025-06-03 09:48:25 - Resultado da meta: false
+2025-06-03 09:48:25 - Consulta de progresso: 
+        SELECT COUNT(*) AS total_vendas, COALESCE(SUM(valor), 0) AS total_receita 
+        FROM vendas 
+        WHERE MONTH(data_venda) = MONTH(CURRENT_DATE()) 
+        AND YEAR(data_venda) = YEAR(CURRENT_DATE())
+2025-06-03 09:48:25 - Resultado do progresso: {"total_vendas":0,"total_receita":"0.00"}
+2025-06-03 09:48:25 - Consulta de metas: SELECT meta_vendas, meta_receita FROM metas WHERE periodo = '2025-06'
+2025-06-03 09:48:25 - Resultado da meta: false
+2025-06-03 09:48:25 - Consulta de progresso: 
+        SELECT COUNT(*) AS total_vendas, COALESCE(SUM(valor), 0) AS total_receita 
+        FROM vendas 
+        WHERE MONTH(data_venda) = MONTH(CURRENT_DATE()) 
+        AND YEAR(data_venda) = YEAR(CURRENT_DATE())
+2025-06-03 09:48:25 - Resultado do progresso: {"total_vendas":0,"total_receita":"0.00"}
+2025-06-03 09:48:32 - Consulta de metas: SELECT meta_vendas, meta_receita FROM metas WHERE periodo = '2025-06'
+2025-06-03 09:48:32 - Resultado da meta: false
+2025-06-03 09:48:32 - Consulta de progresso: 
+        SELECT COUNT(*) AS total_vendas, COALESCE(SUM(valor), 0) AS total_receita 
+        FROM vendas 
+        WHERE MONTH(data_venda) = MONTH(CURRENT_DATE()) 
+        AND YEAR(data_venda) = YEAR(CURRENT_DATE())
+2025-06-03 09:48:32 - Resultado do progresso: {"total_vendas":0,"total_receita":"0.00"}
+2025-06-03 10:18:09 - Iniciando processamento para vendedor ID: Mg== com filtro: mes
+2025-06-03 10:18:09 - Condição de período aplicada: MONTH(data_venda) = MONTH(CURRENT_DATE()) AND YEAR(data_venda) = YEAR(CURRENT_DATE())
+2025-06-03 10:18:09 - Nenhuma meta encontrada para o período 2025-06 e vendedor Mg==
+2025-06-03 10:18:09 - Resultado da consulta de resumo: Array
+(
+    [total_vendas] => 0
+    [receita_total] => 0.00
+)
+
+2025-06-03 10:18:09 - Vendas por mês: Array
+(
+)
+
+2025-06-03 10:18:09 - Vendas por tipo: Array
+(
+)
+
+2025-06-03 10:18:09 - Ranking de vendedores: Array
+(
+)
+
+2025-06-03 10:18:09 - Resposta final: Array
+(
+    [resumo] => Array
+        (
+            [total_vendas] => 0
+            [receita_total] => 0.00
+            [meta_vendas] => 0
+            [meta_receita] => 0
+            [porcentagem_meta_vendas] => 0
+            [porcentagem_meta_receita] => 0
+        )
+
+    [vendasPorMes] => Array
+        (
+            [labels] => Array
+                (
+                )
+
+            [dados] => Array
+                (
+                )
+
+        )
+
+    [vendasPorTipo] => Array
+        (
+            [labels] => Array
+                (
+                )
+
+            [dados] => Array
+                (
+                )
+
+        )
+
+    [rankingVendedores] => Array
+        (
+        )
+
+)
+
+2025-06-03 10:18:17 - Iniciando processamento para vendedor ID: Mg== com filtro: 3meses
+2025-06-03 10:18:17 - Condição de período aplicada: data_venda >= DATE_SUB(CURRENT_DATE(), INTERVAL 3 MONTH)
+2025-06-03 10:18:17 - Nenhuma meta encontrada para o período 2025-06 e vendedor Mg==
+2025-06-03 10:18:17 - Resultado da consulta de resumo: Array
+(
+    [total_vendas] => 0
+    [receita_total] => 0.00
+)
+
+2025-06-03 10:18:17 - Vendas por mês: Array
+(
+)
+
+2025-06-03 10:18:17 - Vendas por tipo: Array
+(
+)
+
+2025-06-03 10:18:17 - Ranking de vendedores: Array
+(
+    [0] => Array
+        (
+            [vendedor] => vendedor
+            [total_vendas] => 1
+        )
+
+)
+
+2025-06-03 10:18:17 - Resposta final: Array
+(
+    [resumo] => Array
+        (
+            [total_vendas] => 0
+            [receita_total] => 0.00
+            [meta_vendas] => 0
+            [meta_receita] => 0
+            [porcentagem_meta_vendas] => 0
+            [porcentagem_meta_receita] => 0
+        )
+
+    [vendasPorMes] => Array
+        (
+            [labels] => Array
+                (
+                )
+
+            [dados] => Array
+                (
+                )
+
+        )
+
+    [vendasPorTipo] => Array
+        (
+            [labels] => Array
+                (
+                )
+
+            [dados] => Array
+                (
+                )
+
+        )
+
+    [rankingVendedores] => Array
+        (
+            [0] => Array
+                (
+                    [vendedor] => vendedor
+                    [total_vendas] => 1
+                )
+
+        )
+
+)
+
+2025-06-03 10:25:47 - Iniciando processamento para vendedor ID: Mg== com filtro: mes
+2025-06-03 10:25:47 - Condição de período aplicada: MONTH(data_venda) = MONTH(CURRENT_DATE()) AND YEAR(data_venda) = YEAR(CURRENT_DATE())
+2025-06-03 10:25:47 - Nenhuma meta encontrada para o período 2025-06 e vendedor Mg==
+2025-06-03 10:25:47 - Resultado da consulta de resumo: Array
+(
+    [total_vendas] => 0
+    [receita_total] => 0.00
+)
+
+2025-06-03 10:25:47 - Vendas por mês: Array
+(
+)
+
+2025-06-03 10:25:47 - Vendas por tipo: Array
+(
+)
+
+2025-06-03 10:25:47 - Ranking de vendedores: Array
+(
+)
+
+2025-06-03 10:25:47 - Resposta final: Array
+(
+    [resumo] => Array
+        (
+            [total_vendas] => 0
+            [receita_total] => 0.00
+            [meta_vendas] => 0
+            [meta_receita] => 0
+            [porcentagem_meta_vendas] => 0
+            [porcentagem_meta_receita] => 0
+        )
+
+    [vendasPorMes] => Array
+        (
+            [labels] => Array
+                (
+                )
+
+            [dados] => Array
+                (
+                )
+
+        )
+
+    [vendasPorTipo] => Array
+        (
+            [labels] => Array
+                (
+                )
+
+            [dados] => Array
+                (
+                )
+
+        )
+
+    [rankingVendedores] => Array
+        (
+        )
+
+)
+
+2025-06-03 10:26:04 - Consulta de metas: SELECT meta_vendas, meta_receita FROM metas WHERE periodo = '2025-06'
+2025-06-03 10:26:04 - Resultado da meta: false
+2025-06-03 10:26:04 - Consulta de progresso: 
+        SELECT COUNT(*) AS total_vendas, COALESCE(SUM(valor), 0) AS total_receita 
+        FROM vendas 
+        WHERE MONTH(data_venda) = MONTH(CURRENT_DATE()) 
+        AND YEAR(data_venda) = YEAR(CURRENT_DATE())
+2025-06-03 10:26:04 - Resultado do progresso: {"total_vendas":0,"total_receita":"0.00"}
+2025-06-03 10:26:09 - Consulta de metas: SELECT meta_vendas, meta_receita FROM metas WHERE periodo = '2025-06'
+2025-06-03 10:26:09 - Resultado da meta: false
+2025-06-03 10:26:09 - Consulta de progresso: 
+        SELECT COUNT(*) AS total_vendas, COALESCE(SUM(valor), 0) AS total_receita 
+        FROM vendas 
+        WHERE MONTH(data_venda) = MONTH(CURRENT_DATE()) 
+        AND YEAR(data_venda) = YEAR(CURRENT_DATE())
+2025-06-03 10:26:09 - Resultado do progresso: {"total_vendas":0,"total_receita":"0.00"}

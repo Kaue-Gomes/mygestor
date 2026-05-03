@@ -1,0 +1,20 @@
+[2025-06-06 00:03:14] Recebido id vendedor (base64): Mg==
+[2025-06-06 00:03:14] Recebido id venda: 
+[2025-06-06 00:08:03] Recebido id vendedor (base64): Mg==
+[2025-06-06 00:08:03] Recebido id venda: 
+[2025-06-06 00:08:18] Recebido id vendedor (base64): Mg==
+[2025-06-06 00:08:18] Recebido id venda: 
+[2025-06-06 00:09:39] Recebido id vendedor (base64): Mg==
+[2025-06-06 00:09:39] Recebido id venda: 
+[2025-06-06 00:11:31] Recebido id vendedor (base64): Mg==
+[2025-06-06 00:11:31] Recebido id venda: 
+[2025-06-06 00:11:37] Recebido id vendedor (base64): Mg==
+[2025-06-06 00:11:37] Recebido id venda: 
+[2025-06-06 00:14:44] === PARÂMETROS RECEBIDOS ===
+[2025-06-06 00:14:44] id (base64): Mg==
+[2025-06-06 00:14:44] venda_id: 
+[2025-06-06 00:14:44] URL completa: https://mygestordash.codesky.com.br/back/vendedor/vendas_recentes.php?id=Mg%3D%3D&filtro=mes
+[2025-06-06 00:15:25] === PARÂMETROS RECEBIDOS ===
+[2025-06-06 00:15:25] id (base64): Mg==
+[2025-06-06 00:15:25] venda_id: 
+[2025-06-06 00:15:25] URL completa: https://mygestordash.codesky.com.br/back/vendedor/vendas_recentes.php?id=Mg%3D%3D&filtro=mes

@@ -1,0 +1,197 @@
+[2025-06-04 11:29:05] ID recebido (não usado na query): Nenhum
+[2025-06-04 11:29:05] Erro: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'p.tipo_pagamento' in 'field list'
+[2025-06-04 11:29:16] ID recebido (não usado na query): Nenhum
+[2025-06-04 11:29:16] Erro: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'p.tipo_pagamento' in 'field list'
+[2025-06-04 12:10:06] ID recebido (não usado na query): Nenhum
+[2025-06-04 12:10:06] 
+        SELECT 
+            v.id AS venda_id,
+            v.data_venda,
+            v.valor,
+            v.status,
+
+            -- Cliente
+            cliente.nome AS cliente_nome,
+
+            -- Vendedor
+            vendedor.nome AS vendedor_nome,
+
+            -- Veículo
+            ve.modelo AS veiculo_modelo,
+            ve.combustivel,
+
+            -- Pagamento
+            p.dinheiro,
+            p.pix,
+            p.id_financiamento,
+            p.id_cartao
+
+        FROM vendas v
+        INNER JOIN usuario cliente ON v.id_cliente = cliente.id
+        INNER JOIN usuario vendedor ON v.id_vendedor = vendedor.id
+        INNER JOIN veiculo ve ON v.id_veiculo = ve.id
+        INNER JOIN pagamentos p ON v.id_pagamento = p.id
+
+        ORDER BY v.data_venda DESC
+    
+[2025-06-04 12:13:48] ID recebido (não usado na query): Nenhum
+[2025-06-04 12:13:48] 
+        SELECT 
+            v.id AS venda_id,
+            v.data_venda,
+            v.valor,
+            v.status,
+
+            -- Cliente
+            cliente.nome AS cliente_nome,
+
+            -- Vendedor
+            vendedor.nome AS vendedor_nome,
+
+            -- Veículo
+            ve.modelo AS veiculo_modelo,
+            ve.combustivel,
+
+            -- Pagamento
+            p.dinheiro,
+            p.pix,
+            p.id_financiamento,
+            p.id_cartao
+
+        FROM vendas v
+        INNER JOIN usuario cliente ON v.id_cliente = cliente.id
+        INNER JOIN usuario vendedor ON v.id_vendedor = vendedor.id
+        INNER JOIN veiculo ve ON v.id_veiculo = ve.id
+        INNER JOIN pagamentos p ON v.id_pagamento = p.id
+
+        ORDER BY v.data_venda DESC
+    
+[2025-06-04 12:18:52] ID recebido (não usado na query): Nenhum
+[2025-06-04 12:18:52] 
+        SELECT 
+            v.id AS venda_id,
+            v.data_venda,
+            v.valor,
+            v.status,
+
+            cliente.nome AS cliente_nome,
+            vendedor.nome AS vendedor_nome,
+
+            ve.modelo AS veiculo_modelo,
+            ve.combustivel,
+
+            p.dinheiro,
+            p.pix,
+            p.id_financiamento,
+            p.id_cartao
+
+        FROM vendas v
+        INNER JOIN usuario cliente ON v.id_cliente = cliente.id
+        INNER JOIN usuario vendedor ON v.id_vendedor = vendedor.id
+        INNER JOIN veiculo ve ON v.id_veiculo = ve.id
+        INNER JOIN pagamentos p ON v.id_pagamento = p.id
+
+        ORDER BY v.data_venda DESC
+    
+[2025-06-04 12:20:25] ID recebido (não usado na query): Nenhum
+[2025-06-04 12:20:25] 
+        SELECT 
+            v.id AS venda_id,
+            v.data_venda,
+            v.valor,
+            v.status,
+
+            cliente.nome AS cliente_nome,
+            vendedor.nome AS vendedor_nome,
+
+            ve.modelo AS veiculo_modelo,
+            ve.combustivel,
+
+            p.dinheiro,
+            p.pix,
+            p.id_financiamento,
+            p.id_cartao
+
+        FROM vendas v
+        INNER JOIN usuario cliente ON v.id_cliente = cliente.id
+        INNER JOIN usuario vendedor ON v.id_vendedor = vendedor.id
+        INNER JOIN veiculo ve ON v.id_veiculo = ve.id
+        INNER JOIN pagamentos p ON v.id_pagamento = p.id
+
+        ORDER BY v.data_venda DESC
+    
+[2025-06-04 12:20:45] ID recebido (não usado na query): Nenhum
+[2025-06-04 12:20:45] 
+        SELECT 
+            v.id AS venda_id,
+            v.data_venda,
+            v.valor,
+            v.status,
+
+            cliente.nome AS cliente_nome,
+            vendedor.nome AS vendedor_nome,
+
+            ve.modelo AS veiculo_modelo,
+            ve.combustivel,
+
+            p.dinheiro,
+            p.pix,
+            p.id_financiamento,
+            p.id_cartao
+
+        FROM vendas v
+        INNER JOIN usuario cliente ON v.id_cliente = cliente.id
+        INNER JOIN usuario vendedor ON v.id_vendedor = vendedor.id
+        INNER JOIN veiculo ve ON v.id_veiculo = ve.id
+        INNER JOIN pagamentos p ON v.id_pagamento = p.id
+
+        ORDER BY v.data_venda DESC
+    
+[2025-06-04 12:25:09] ID recebido (não usado na query): Nenhum
+[2025-06-04 12:25:09] 
+        SELECT 
+            v.id AS venda_id,
+            v.data_venda,
+            v.valor,
+            v.status,
+
+            cliente.nome AS cliente_nome,
+            vendedor.nome AS vendedor_nome,
+
+            ve.modelo AS veiculo_modelo,
+            ve.combustivel,
+
+            p.dinheiro,
+            p.pix,
+            p.id_financiamento,
+            p.id_cartao
+
+        FROM vendas v
+        INNER JOIN usuario cliente ON v.id_cliente = cliente.id
+        INNER JOIN usuario vendedor ON v.id_vendedor = vendedor.id
+        INNER JOIN veiculo ve ON v.id_veiculo = ve.id
+        INNER JOIN pagamentos p ON v.id_pagamento = p.id
+
+        ORDER BY v.data_venda DESC
+    
+[2025-06-04 12:29:09] Erro de banco de dados: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'tipo' in 'where clause'
+[2025-06-04 12:34:49] Erro de banco de dados: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.cliente' doesn't exist
+[2025-06-04 12:35:05] Erro de banco de dados: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.cliente' doesn't exist
+[2025-06-04 12:36:19] Erro de banco de dados: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'ativo' in 'where clause'
+[2025-06-04 12:36:20] Erro de banco de dados: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'ativo' in 'where clause'
+[2025-06-04 12:38:06] Erro de banco de dados: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.preco' in 'field list'
+[2025-06-04 12:38:25] Erro de banco de dados: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.valor' in 'field list'
+[2025-06-04 12:38:28] Erro de banco de dados: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.valor' in 'field list'
+[2025-06-04 13:17:05] Erro geral: Para pagamento com cartão, o campo valor_total é obrigatório.
+[2025-06-04 13:17:09] Erro geral: Para pagamento com cartão, o campo valor_total é obrigatório.
+[2025-06-04 14:10:05] Venda cadastrada - ID: 0 | Cliente: 32 | Valor: 130000
+[2025-06-04 14:19:33] Venda cadastrada - ID: 0 | Cliente: 34 | Valor: 115000
+[2025-06-04 19:06:10] Venda cadastrada - ID: 0 | Cliente: 36 | Valor: 170000
+[2025-06-04 19:11:45] Venda cadastrada - ID: 0 | Cliente: 34 | Valor: 30000
+[2025-06-06 12:45:49] Venda cadastrada - ID: 0 | Cliente: 33 | Valor: 50000
+[2025-06-06 12:51:05] Venda cadastrada - ID: 0 | Cliente: 33 | Valor: 60000
+[2025-06-09 09:18:05] Venda cadastrada - ID: 0 | Cliente: 34 | Valor: 130000
+[2025-06-09 09:25:00] Venda cadastrada - ID: 0 | Cliente: 33 | Valor: 90000
+[2025-06-09 09:37:16] Venda cadastrada - ID: 0 | Cliente: 33 | Valor: 27000
+[2025-06-21 14:41:38] Venda cadastrada - ID: 0 | Cliente: 32 | Valor: 20000
+[2025-07-27 13:46:13] Venda cadastrada - ID: 0 | Cliente: 35 | Valor: 22000

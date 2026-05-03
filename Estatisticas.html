@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estatísticas - Concessionária</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estastisicas.css">
+</head>
+<body>
+    <header class="main-header">
+        <!-- Botão para telas maiores -->
+        <button id="sidebarToggle" class="btn btn-sm me-3 d-none d-md-block">
+            <i class="fas fa-bars"></i>
+        </button>
+    
+        <!-- Botão para telas menores -->
+        <button id="mobileToggle" class="btn btn-sm me-3 d-block d-md-none">
+            <i class="fas fa-bars"></i>
+        </button>
+    
+        <div class="d-flex align-items-center">
+            <i class="fas fa-chart-line me-2"></i>
+            <h5 class="mb-0 d-none d-md-block">Estatísticas - Concessionária</h5>
+            
+        </div>
+        <div class="ms-auto d-flex align-items-center">
+            <div class="dropdown me-3">
+                <button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button" id="periodDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="fas fa-calendar-alt me-1"></i> Últimos 7 dias
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="periodDropdown">
+                    <li><a class="dropdown-item" href="#"><i class="fas fa-calendar-day me-2"></i>Hoje</a></li>
+                    <li><a class="dropdown-item" href="#"><i class="fas fa-calendar-week me-2"></i>Últimos 7 dias</a></li>
+                    <li><a class="dropdown-item" href="#"><i class="fas fa-calendar-alt me-2"></i>Este mês</a></li>
+                    <li><a class="dropdown-item" href="#"><i class="fas fa-calendar me-2"></i>Este ano</a></li>
+                </ul>
+            </div>
+            <button class="btn btn-sm btn-primary me-3">
+                <i class="fas fa-download me-1"></i> Exportar
+            </button>
+            <button class="btn btn-sm theme-switch" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-items mt-2">
+            <div class="sidebar-item ">
+                <a href="index.html"><i class="fas fa-car"></i> <span>Visão Geral</span></a>
+            </div>
+            <div class="sidebar-item active">
+                <i class="fas fa-users"></i> <span>Estatísticas</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fas fa-handshake"></i> <span>Clientes</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fas fa-money-bill-wave"></i> <span>Pagamentos</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fas fa-calendar-alt"></i> <span>Períodos</span>
+            </div>
+            <div class="sidebar-item">
+                <i class="fas fa-cog"></i> <span>Configurações</span>
+            </div>
+            
+            <hr>
+            
+            <div class="sidebar-item">
+                <i class="fas fa-sign-out-alt"></i> <span>Sair</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content" id="content">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h4 class="animated fadeIn">Estatísticas de Vendas</h4>
+            
+            <div class="d-md-flex d-none align-items-center">
+                <div class="btn-group period-filter">
+                    <input type="radio" class="btn-check" name="period" id="periodDay" autocomplete="off">
+                    <label class="btn btn-sm btn-outline-secondary" for="periodDay">Dia</label>
+                    
+                    <input type="radio" class="btn-check" name="period" id="periodWeek" autocomplete="off" checked>
+                    <label class="btn btn-sm btn-outline-secondary" for="periodWeek">Semana</label>
+                    
+                    <input type="radio" class="btn-check" name="period" id="periodMonth" autocomplete="off">
+                    <label class="btn btn-sm btn-outline-secondary" for="periodMonth">Mês</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cards Summary -->
+        <div class="row g-3 mb-4">
+            <div class="col-xl-3 col-md-6">
+                <div class="card animated fadeIn">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="text-muted mb-1">Veículos Vendidos</h6>
+                                <h3 class="mb-0">45</h3>
+                                <small class="text-success"><i class="fas fa-arrow-up me-1"></i>8.5% mensal</small>
+                            </div>
+                            <div class="bg-primary bg-opacity-10 p-3 rounded-circle">
+                                <i class="fas fa-car text-primary fa-2x"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6">
+                <div class="card animated fadeIn" style="animation-delay: 0.1s">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="text-muted mb-1">Receita Total</h6>
+                                <h3 class="mb-0">R$ 1.8M</h3>
+                                <small class="text-success"><i class="fas fa-arrow-up me-1"></i>12.3% mensal</small>
+                            </div>
+                            <div class="bg-success bg-opacity-10 p-3 rounded-circle">
+                                <i class="fas fa-dollar-sign text-success fa-2x"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6">
+                <div class="card animated fadeIn" style="animation-delay: 0.2s">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="text-muted mb-1">Clientes Novos</h6>
+                                <h3 class="mb-0">28</h3>
+                                <small class="text-danger"><i class="fas fa-arrow-down me-1"></i>3.2% mensal</small>
+                            </div>
+                            <div class="bg-info bg-opacity-10 p-3 rounded-circle">
+                                <i class="fas fa-users text-info fa-2x"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-md-6">
+                <div class="card animated fadeIn" style="animation-delay: 0.3s">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="text-muted mb-1">Ticket Médio</h6>
+                                <h3 class="mb-0">R$ 40k</h3>
+                                <small class="text-success"><i class="fas fa-arrow-up me-1"></i>5.7% mensal</small>
+                            </div>
+                            <div class="bg-warning bg-opacity-10 p-3 rounded-circle">
+                                <i class="fas fa-tag text-warning fa-2x"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gráficos -->
+        <div class="row g-3 mb-4">
+            <div class="col-lg-8">
+                <div class="card h-100 animated fadeIn" style="animation-delay: 0.4s">
+                    <div class="card-header bg-transparent border-0 d-flex justify-content-between align-items-center">
+                        <h6 class="mb-0">Tendência de Vendas</h6>
+                        <div class="dropdown">
+                            <button class="btn btn-sm btn-link dropdown-toggle p-0" type="button" id="chartOptionsDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fas fa-ellipsis-v"></i>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="chartOptionsDropdown">
+                                <li><a class="dropdown-item" href="#"><i class="fas fa-download me-2"></i>Exportar PNG</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="fas fa-file-csv me-2"></i>Exportar CSV</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#"><i class="fas fa-sync me-2"></i>Atualizar</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="chart-container">
+                            <canvas id="salesTrendChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4">
+                <div class="card h-100 animated fadeIn" style="animation-delay: 0.5s">
+                    <div class="card-header bg-transparent border-0 d-flex justify-content-between align-items-center">
+                        <h6 class="mb-0">Marcas Mais Vendidas</h6>
+                        <span class="badge rounded-pill bg-primary">Top 5</span>
+                    </div>
+                    <div class="card-body d-flex align-items-center justify-content-center">
+                        <div class="chart-container">
+                            <canvas id="brandsChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-12">
+            <div class="card h-100 animated fadeIn" style="animation-delay: 0.6s">
+                <div class="card-header bg-transparent border-0 d-flex justify-content-between align-items-center">
+                    <h6 class="mb-0">Crescimento de Clientes</h6>
+                </div>
+                <div class="card-body">
+                    <div class="chart-container">
+                        <canvas id="customerGrowthChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-3 mb-4">
+            <div class="col-lg-6">
+                <div class="card h-100 animated fadeIn" style="animation-delay: 0.6s">
+                    <div class="card-header bg-transparent border-0 d-flex justify-content-between align-items-center">
+                        <h6 class="mb-0">Veículos Mais Vendidos</h6>
+                        <div class="btn-group btn-group-sm">
+                            <button type="button" class="btn btn-outline-secondary active" data-period="daily">Diário</button>
+                            <button type="button" class="btn btn-outline-secondary" data-period="weekly">Semanal</button>
+                            <button type="button" class="btn btn-outline-secondary" data-period="monthly">Mensal</button>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="chart-container">
+                            <canvas id="vehiclesChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card h-100 animated fadeIn" style="animation-delay: 0.7s">
+                    <div class="card-header bg-transparent border-0 d-flex justify-content-between align-items-center">
+                        <h6 class="mb-0">Desempenho por Categoria</h6>
+                        <div class="dropdown">
+                            <button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button" id="categoryDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                Todas Categorias
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="categoryDropdown">
+                                <li><a class="dropdown-item" href="#">Todas Categorias</a></li>
+                                <li><a class="dropdown-item" href="#">Sedan</a></li>
+                                <li><a class="dropdown-item" href="#">SUV</a></li>
+                                <li><a class="dropdown-item" href="#">Hatch</a></li>
+                                <li><a class="dropdown-item" href="#">Pickup</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="chart-container">
+                            <canvas id="categoryChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Funcionários Destaque -->
+        <div class="card mb-4 animated fadeIn" style="animation-delay: 0.8s">
+            <div class="card-header bg-transparent d-flex justify-content-between align-items-center">
+                <h6 class="mb-0">Funcionários Destaque</h6>
+                <button class="btn btn-sm btn-link">Ver todos</button>
+            </div>
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th class="ps-3">Funcionário</th>
+                                <th>Total de Vendas</th>
+                                <th>Valor Arrecadado</th>
+                                <th>Taxa de Conversão</th>
+                                <th>Detalhes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="ps-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="avatar-sm me-3 bg-primary bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                            <span class="text-primary fw-bold">JS</span>
+                                        </div>
+                                        <div>
+                                            <h6 class="mb-0">João Silva</h6>
+                                            <small class="text-muted">Consultor Sênior</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="badge bg-success">15</span>
+                                </td>
+                                <td>R$ 500.000</td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <div class="progress flex-grow-1" style="height: 5px;">
+                                            <div class="progress-bar bg-success" role="progressbar" style="width: 78%;" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100"></div>
+                                        </div>
+                                        <span class="ms-2">78%</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#employeeModalJoao">
+                                        <i class="fas fa-eye me-1"></i> Histórico
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="ps-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="avatar-sm me-3 bg-info bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                            <span class="text-info fw-bold">MS</span>
+                                        </div>
+                                        <div>
+                                            <h6 class="mb-0">Maria Santos</h6>
+                                            <small class="text-muted">Consultora</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="badge bg-primary">12</span>
+                                </td>
+                                <td>R$ 420.000</td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <div class="progress flex-grow-1" style="height: 5px;">
+                                            <div class="progress-bar bg-primary" role="progressbar" style="width: 65%;" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                                        </div>
+                                        <span class="ms-2">65%</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#employeeModalMaria">
+                                        <i class="fas fa-eye me-1"></i> Histórico
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="ps-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="avatar-sm me-3 bg-warning bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                            <span class="text-warning fw-bold">PL</span>
+                                        </div>
+                                        <div>
+                                            <h6 class="mb-0">Pedro Lima</h6>
+                                            <small class="text-muted">Consultor Júnior</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="badge bg-warning">8</span>
+                                </td>
+                                <td>R$ 320.000</td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <div class="progress flex-grow-1" style="height: 5px;">
+                                            <div class="progress-bar bg-warning" role="progressbar" style="width: 52%;" aria-valuenow="52" aria-valuemin="0" aria-valuemax="100"></div>
+                                        </div>
+                                        <span class="ms-2">52%</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#employeeModalPedro">
+                                        <i class="fas fa-eye me-1"></i> Histórico
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Clientes Destaque -->
+        <div class="card mb-4 animated fadeIn" style="animation-delay: 0.9s">
+            <div class="card-header bg-transparent d-flex justify-content-between align-items-center">
+                <h6 class="mb-0">Clientes Destaque</h6>
+                <button class="btn btn-sm btn-link">Ver todos</button>
+            </div>
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th class="ps-3">Cliente</th>
+                                <th>Total de Compras</th>
+                                <th>Valor Gasto</th>
+                                <th>Última Compra</th>
+                                <th>Detalhes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="ps-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="avatar-sm me-3 bg-success bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                            <span class="text-success fw-bold">CL</span>
+                                        </div>
+                                        <div>
+                                            <h6 class="mb-0">Carlos Lima</h6>
+                                            <small class="text-muted">VIP Platinum</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>5</td>
+                                <td>R$ 250.000</td>
+                                <td>15/03/2025</td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#clientModalCarlos">
+                                        <i class="fas fa-car me-1"></i> Ver Veículos
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="ps-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="avatar-sm me-3 bg-info bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                            <span class="text-info fw-bold">AP</span>
+                                        </div>
+                                        <div>
+                                            <h6 class="mb-0">Ana Pereira</h6>
+                                            <small class="text-muted">VIP Gold</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>3</td>
+                                <td>R$ 180.000</td>
+                                <td>10/03/2025</td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#clientModalAna">
+                                        <i class="fas fa-car me-1"></i> Ver Veículos
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="ps-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="avatar-sm me-3 bg-warning bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                            <span class="text-warning fw-bold">RF</span>
+                                        </div>
+                                        <div>
+                                            <h6 class="mb-0">Roberto Fernandes</h6>
+                                            <small class="text-muted">VIP Silver</small>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>2</td>
+                                <td>R$ 120.000</td>
+                                <td>05/03/2025</td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#clientModalRoberto">
+                                        <i class="fas fa-car me-1"></i> Ver Veículos
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modais -->
+    <!-- Modal Funcionário João -->
+    <div class="modal fade" id="employeeModalJoao" tabindex="-1" aria-labelledby="employeeModalLabelJoao" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="employeeModalLabelJoao">Histórico de Vendas - João Silva</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                            <h5>Performance</h5>
+                            <p class="mb-0">Vendas realizadas nos últimos 30 dias</p>
+                        </div>
+                        <div class="btn-group btn-group-sm">
+                            <button type="button" class="btn btn-outline-primary active">Vendas</button>
+                            <button type="button" class="btn btn-outline-primary">Comissões</button>
+                        </div>
+                    </div>
+                    <div class="chart-container mb-4" style="height: 200px;">
+                        <canvas id="employeePerformanceChart"></canvas>
+                    </div>
+                    <h5 class="mb-3">Detalhes das Vendas</h5>
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Data</th>
+                                    <th>Veículo</th>
+                                    <th>Cliente</th>
+                                    <th>Valor</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>15/03/2025</td>
+                                    <td>Fiat Uno</td>
+                                    <td>Carlos Lima</td>
+                                    <td>R$ 35.000</td>
+                                    <td><span class="badge bg-success">Concluída</span></td>
+                                </tr>
+                                <tr>
+                                    <td>14/03/2025</td>
+                                    <td>Volkswagen Gol</td>
+                                    <td>Maria Santos</td>
+                                    <td>R$ 42.000</td>
+                                    <td><span class="badge bg-success">Concluída</span></td>
+                                </tr>
+                                <tr>
+                                    <td>12/03/2025</td>
+                                    <td>Chevrolet Onix</td>
+                                    <td>Pedro Alves</td>
+                                    <td>R$ 47.000</td>
+                                    <td><span class="badge bg-success">Concluída</span></td>
+                                </tr>
+                                <tr>
+                                    <td>10/03/2025</td>
+                                    <td>Hyundai HB20</td>
+                                    <td>Ana Pereira</td>
+                                    <td>R$ 39.500</td>
+                                    <td><span class="badge bg-success">Concluída</span></td>
+                                </tr>
+                                <tr>
+                                    <td>08/03/2025</td>
+                                    <td>Fiat Argo</td>
+                                    <td>Roberto Fernandes</td>
+                                    <td>R$ 36.800</td>
+                                    <td><span class="badge bg-success">Concluída</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-primary">Exportar Relatório</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Cliente Carlos -->
+    <div class="modal fade" id="clientModalCarlos" tabindex="-1" aria-labelledby="clientModalLabelCarlos" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="clientModalLabelCarlos">Veículos Adquiridos - Carlos Lima</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <div class="card bg-primary bg-opacity-10 border-0">
+                                <div class="card-body">
+                                    <h6 class="mb-2">Detalhes do Cliente</h6>
+                                    <p class="mb-1"><strong>Nome:</strong> Carlos Lima</p>
+                                    <p class="mb-1"><strong>Contato:</strong> (11) 99999-8888</p>
+                                    <p class="mb-1"><strong>Email:</strong> carlos.lima@email.com</p>
+                                    <p class="mb-1"><strong>Cadastro:</strong> 01/01/2023</p>
+                                    <p class="mb-0"><strong>Categoria:</strong> VIP Platinum</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h6 class="mb-2">Análise de Gastos</h6>
+                                    <div class="chart-container">
+                                        <canvas id="clientSpendingChart"></canvas>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h5 class="mb-3">Histórico de Aquisições</h5>
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Data</th>
+                                    <th>Veículo</th>
+                                    <th>Valor</th>
+                                    <th>Vendedor</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>15/03/2025</td>
+                                    <td>Fiat Uno</td>
+                                    <td>R$ 35.000</td>
+                                    <td>João Silva</td>
+                                    <td><span class="badge bg-success">Concluída</span></td>
+                                </tr>
+                                <tr>
+                                    <td>12/03/2025</td>
+                                    <td>Chevrolet Onix</td>
+                                    <td>R$ 50.000</td>
+                                    <td>Maria Santos</td>
+                                    <td><span class="badge bg-success">Concluída</span></td>
+                                </tr>
+                                <tr>
+                                    <td>10/12/2024</td>
+                                    <td>Honda Civic</td>
+                                    <td>R$ 92.000</td>
+                                    <td>Pedro Lima</td>
+                                    <td><span class="badge bg-success">Concluída</span></td>
+                                </tr>
+                                <tr>
+                                    <td>05/08/2024</td>
+                                    <td>Renault Kwid</td>
+                                    <td>R$ 38.000</td>
+                                    <td>João Silva</td>
+                                    <td><span class="badge bg-success">Concluída</span></td>
+                                </tr>
+                                <tr>
+                                    <td>15/01/2024</td>
+                                    <td>Ford Ka</td>
+                                    <td>R$ 35.000</td>
+                                    <td>Maria Santos</td>
+                                    <td><span class="badge bg-success">Concluída</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-primary">Exportar Relatório</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+     
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <script src="Estastisica.js"></script>
+</body>
+</html>

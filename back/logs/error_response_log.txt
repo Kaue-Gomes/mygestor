@@ -1,0 +1,28 @@
+[2025-05-30 12:28:12] {
+    "error": true,
+    "message": "Falha na decodificação Base64"
+}
+[2025-05-30 12:56:17] {
+    "error": true,
+    "message": "SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'FROM vendas v\r\n            INNER JOIN clientes c ON v.id_cliente = c.id\r\n       ' at line 19"
+}
+[2025-06-05 23:48:25] {
+    "error": true,
+    "message": "ID do veículo inválido ou não fornecido"
+}
+[2025-06-05 23:48:58] {
+    "error": true,
+    "message": "ID do veículo inválido ou não fornecido"
+}
+[2025-06-05 23:49:00] {
+    "error": true,
+    "message": "ID do veículo inválido ou não fornecido"
+}
+[2025-06-05 23:49:18] {
+    "error": true,
+    "message": "ID do veículo inválido ou não fornecido"
+}
+[2025-06-05 23:49:29] {
+    "error": true,
+    "message": "ID do veículo inválido ou não fornecido"
+}

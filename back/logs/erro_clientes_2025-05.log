@@ -1,0 +1,18 @@
+[2025-05-02 00:36:23] Erro ao cadastrar cliente: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'data_cadastro' in 'field list'
+Arquivo: C:\xampp\htdocs\MyGestorGerenciator - SOBRANCELHAS\back\save_clients.php na linha 99
+Dados enviados: {"nome":"ass","id_cliente":"","rg":"12.222.222-2","cpf":"212.222.222-22","email":"ass@gmail.com","numero":"(22) 22212-2222","avaliacao":"3","como_conheceu":"aaaaa","cep":"","rua":"","numero_endereco":"","bairro":"","cidade":"","estado":""}
+Trace: #0 C:\xampp\htdocs\MyGestorGerenciator - SOBRANCELHAS\back\save_clients.php(99): PDOStatement->execute()
+#1 {main}
+
+[2025-05-02 01:06:16] Erro ao cadastrar cliente: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'data_cadastro' in 'field list'
+Arquivo: C:\xampp\htdocs\MyGestorGerenciator - SOBRANCELHAS\back\save_clients.php na linha 106
+Dados enviados: {"data_cadastro":"2025-05-01 23:06:12","nome":"ass","id_cliente":"","rg":"12.222.222-2","cpf":"212.222.222-22","email":"ass@gmail.com","numero":"(22) 22212-2222","avaliacao":"4","como_conheceu":"aaaaa","cep":"","rua":"","numero_endereco":"","bairro":"","cidade":"","estado":""}
+Trace: #0 C:\xampp\htdocs\MyGestorGerenciator - SOBRANCELHAS\back\save_clients.php(106): PDOStatement->execute()
+#1 {main}
+
+[2025-05-02 02:08:57] Erro ao cadastrar cliente: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'cep' in 'field list'
+Arquivo: C:\xampp\htdocs\MyGestorGerenciator - SOBRANCELHAS\back\save_clients.php na linha 83
+Dados enviados: {"data_cadastro":"2025-05-02 00:08:37","nome":"ass","id_cliente":"","rg":"12.222.222-2","cpf":"212.222.222-22","email":"ass@gmail.com","numero":"(22) 22212-2222","avaliacao":"3","como_conheceu":"aaaaa","rua":"Rua Hugo Vitor","numero_endereco":"431","bairro":"Ant\u00f4nio Bezerra","cidade":"Fortaleza","estado":"Ce"}
+Trace: #0 C:\xampp\htdocs\MyGestorGerenciator - SOBRANCELHAS\back\save_clients.php(83): PDOStatement->execute()
+#1 {main}
+

@@ -1,0 +1,58 @@
+[2025-05-28 20:00:18] Erro: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'data_venda' in 'where clause'
+[2025-05-28 20:04:52] Erro: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'meta_vendas' in 'field list'
+[2025-05-28 20:32:47] Erro: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id_empresa' in 'where clause'
+[2025-05-28 20:32:47] Erro: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id_empresa' in 'where clause'
+[2025-05-28 20:35:01] Erro: ID do usuário não foi fornecido ou é inválido.
+[2025-05-28 20:36:36] Erro: ID do usuário não foi fornecido ou é inválido.
+[2025-05-28 20:37:10] Erro: ID do usuário não foi fornecido ou é inválido.
+[2025-05-28 20:37:12] Erro: ID do usuário não foi fornecido ou é inválido.
+[2025-05-28 20:37:30] Erro: ID do usuário não foi fornecido ou é inválido.
+[2025-05-29 12:54:22] Erro: ID do usuário não foi fornecido ou é inválido.
+[2025-05-29 12:57:04] Erro: ID do usuário não foi fornecido ou é inválido.
+[2025-05-29 12:57:20] Erro: ID do usuário não foi fornecido ou é inválido.
+[2025-05-29 13:01:38] Erro: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id_usuario' in 'where clause'
+[2025-05-29 13:01:51] Erro: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'id_usuario' in 'where clause'
+[2025-05-29 15:43:48] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.veiculo' in 'field list'
+[2025-05-29 15:44:51] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'v.veiculo' in 'field list'
+[2025-05-29 15:47:33] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.veiculos' doesn't exist
+[2025-05-29 15:47:59] SQLSTATE[42S22]: Column not found: 1054 Unknown column 've.nome' in 'field list'
+[2025-05-29 16:19:05] ID do usuário não foi fornecido ou é inválido. ID recebido: '${idCriptografado}' | Decodificado: '0'
+[2025-05-29 16:25:36] ID do usuário não foi fornecido ou é inválido. ID recebido: '${idCriptografado}' | Decodificado: '0'
+[2025-05-29 16:26:13] ID do usuário não foi fornecido ou é inválido. ID recebido: '${idCriptografado}' | Decodificado: '0'
+[2025-05-29 16:26:14] ID do usuário não foi fornecido ou é inválido. ID recebido: '${idCriptografado}' | Decodificado: '0'
+[2025-05-29 22:37:25] ID do usuário não foi fornecido ou é inválido. ID recebido: '${idCriptografado}' | Decodificado: '0'
+[2025-05-29 22:37:39] ID do usu�rio n�o foi fornecido ou � inv�lido. ID recebido: '${idCriptografado}' | Decodificado: '0'
+[2025-05-29 22:37:42] ID do usu�rio n�o foi fornecido ou � inv�lido. ID recebido: '${idCriptografado}' | Decodificado: '0'
+[2025-05-29 22:44:59] ID inválido ou não fornecido. Recebido: '${idCriptografado}' | Decodificado: ''
+[2025-05-29 22:45:07] ID inválido ou não fornecido. Recebido: '${idCriptografado}' | Decodificado: ''
+[2025-05-29 22:45:08] ID inválido ou não fornecido. Recebido: '${idCriptografado}' | Decodificado: ''
+[2025-05-29 22:53:58] ID inválido ou não fornecido. Recebido: '${idCriptografado}' | Decodificado: ''
+[2025-05-29 22:54:08] ID inválido ou não fornecido. Recebido: '${idCriptografado}' | Decodificado: ''
+[2025-05-29 22:54:09] ID inválido ou não fornecido. Recebido: '${idCriptografado}' | Decodificado: ''
+[2025-05-29 22:57:11] ID inválido ou não fornecido. Recebido: '${idCriptografado}' | Decodificado: ''
+[2025-05-29 23:05:33] ID inválido ou não fornecido. Recebido: '${idCriptografado}' | Decodificado: ''
+[2025-05-29 23:05:36] ID inválido ou não fornecido. Recebido: '${idCriptografado}' | Decodificado: ''
+[2025-05-29 23:08:56] ID inválido ou não fornecido. Recebido: '${idCriptografado}' | Decodificado: ''
+[2025-05-29 23:08:59] ID inválido ou não fornecido. Recebido: '${idCriptografado}' | Decodificado: ''
+[2025-05-29 23:14:40] ID inválido ou não fornecido. Recebido: '${encodeURIComponent(idCriptografado)}' | Decodificado: ''
+[2025-05-29 23:19:56] Erro: Formato de ID inválido | ID Recebido: ${Mg==}
+[2025-05-29 23:29:51] Erro: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.categorias' doesn't exist | ID Recebido: Mg==
+[2025-05-29 23:30:02] Erro: Formato de ID inválido | ID Recebido: ${Mg==}
+[2025-05-29 23:30:31] Erro: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.categorias' doesn't exist | ID Recebido: Mg==
+[2025-05-30 12:28:12] Erro: Falha na decodificação Base64
+[2025-05-30 12:56:17] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'FROM vendas v
+            INNER JOIN clientes c ON v.id_cliente = c.id
+       ' at line 19
+[2025-06-05 23:48:25] Erro: ID do veículo inválido ou não fornecido
+[2025-06-05 23:48:58] Erro: ID do veículo inválido ou não fornecido
+[2025-06-05 23:49:00] Erro: ID do veículo inválido ou não fornecido
+[2025-06-05 23:49:18] Erro: ID do veículo inválido ou não fornecido
+[2025-06-05 23:49:29] Erro: ID do veículo inválido ou não fornecido
+[2025-06-21 10:44:57] ID do usu�rio n�o foi fornecido ou � inv�lido. ID recebido: '' | Decodificado: '0'
+[2025-06-21 10:45:54] ID do usu�rio n�o foi fornecido ou � inv�lido. ID recebido: '' | Decodificado: '0'
+[2025-06-21 10:46:31] ID do usu�rio n�o foi fornecido ou � inv�lido. ID recebido: '' | Decodificado: '0'
+[2025-06-21 10:47:20] ID do usu�rio n�o foi fornecido ou � inv�lido. ID recebido: '' | Decodificado: '0'
+[2025-06-21 10:49:59] ID do usu�rio n�o foi fornecido ou � inv�lido. ID recebido: '' | Decodificado: '0'
+[2025-06-21 10:52:26] ID do usu�rio n�o foi fornecido ou � inv�lido. ID recebido: '' | Decodificado: '0'
+[2025-06-21 10:55:02] ID do usu�rio n�o foi fornecido ou � inv�lido. ID recebido: '' | Decodificado: '0'
+[2025-06-21 10:55:05] ID do usu�rio n�o foi fornecido ou � inv�lido. ID recebido: '' | Decodificado: '0'

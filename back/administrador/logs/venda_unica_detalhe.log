@@ -1,0 +1,77 @@
+[2025-06-21 13:13:14] Requisição recebida - Venda ID: 8
+[2025-06-21 13:13:14] Erro no banco de dados: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.usuarios' doesn't exist
+[2025-06-21 13:19:34] Requisição recebida - Venda ID: 8
+[2025-06-21 13:19:34] Erro no banco de dados: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.usuarios' doesn't exist
+[2025-06-21 13:20:00] Parâmetro venda_id é obrigatório
+[2025-06-21 13:21:17] Requisição recebida - Venda ID: 1
+[2025-06-21 13:21:17] Erro no banco de dados: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.usuarios' doesn't exist
+[2025-06-21 13:22:15] Requisição recebida - Venda ID: 10
+[2025-06-21 13:22:15] Erro no banco de dados: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.usuarios' doesn't exist
+[2025-06-21 13:22:22] Requisição recebida - Venda ID: 7
+[2025-06-21 13:22:22] Erro no banco de dados: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.usuarios' doesn't exist
+[2025-06-21 13:22:44] Requisição recebida - Venda ID: 9
+[2025-06-21 13:22:44] Erro no banco de dados: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.usuarios' doesn't exist
+[2025-06-21 13:23:25] Requisição recebida - Venda ID: 1
+[2025-06-21 13:23:25] Venda encontrada e enviada com sucesso - Venda ID: 1, Tipo Pagamento: Dinheiro
+[2025-06-21 13:23:32] Requisição recebida - Venda ID: 8
+[2025-06-21 13:23:32] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-21 13:24:31] Requisição recebida - Venda ID: 1
+[2025-06-21 13:24:31] Venda encontrada e enviada com sucesso - Venda ID: 1, Tipo Pagamento: Dinheiro
+[2025-06-21 13:27:47] Requisição recebida - Venda ID: 1
+[2025-06-21 13:27:47] Venda encontrada e enviada com sucesso - Venda ID: 1, Tipo Pagamento: Dinheiro
+[2025-06-21 13:27:47] Requisição recebida - Venda ID: 1
+[2025-06-21 13:27:47] Venda encontrada e enviada com sucesso - Venda ID: 1, Tipo Pagamento: Dinheiro
+[2025-06-21 13:59:05] Requisição recebida - Venda ID: 9
+[2025-06-21 13:59:05] Venda encontrada e enviada com sucesso - Venda ID: 9, Tipo Pagamento: Pix
+[2025-06-21 13:59:05] Requisição recebida - Venda ID: 9
+[2025-06-21 13:59:05] Venda encontrada e enviada com sucesso - Venda ID: 9, Tipo Pagamento: Pix
+[2025-06-21 13:59:31] Requisição recebida - Venda ID: 8
+[2025-06-21 13:59:31] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-21 13:59:31] Requisição recebida - Venda ID: 8
+[2025-06-21 13:59:31] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-21 13:59:36] Requisição recebida - Venda ID: 8
+[2025-06-21 13:59:36] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-21 13:59:36] Requisição recebida - Venda ID: 8
+[2025-06-21 13:59:36] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-21 14:05:12] Requisição recebida - Venda ID: 8
+[2025-06-21 14:05:12] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-21 14:05:12] Requisição recebida - Venda ID: 8
+[2025-06-21 14:05:12] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-21 14:08:00] Requisição recebida - Venda ID: 8
+[2025-06-21 14:08:00] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-21 14:08:12] Requisição recebida - Venda ID: 8
+[2025-06-21 14:08:12] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-21 14:08:15] Requisição recebida - Venda ID: 9
+[2025-06-21 14:08:15] Venda encontrada e enviada com sucesso - Venda ID: 9, Tipo Pagamento: Pix
+[2025-06-21 14:08:30] Requisição recebida - Venda ID: 9
+[2025-06-21 14:08:30] Venda encontrada e enviada com sucesso - Venda ID: 9, Tipo Pagamento: Pix
+[2025-06-21 14:08:31] Requisição recebida - Venda ID: 9
+[2025-06-21 14:08:31] Venda encontrada e enviada com sucesso - Venda ID: 9, Tipo Pagamento: Pix
+[2025-06-21 14:08:59] Requisição recebida - Venda ID: 8
+[2025-06-21 14:08:59] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-21 14:08:59] Requisição recebida - Venda ID: 8
+[2025-06-21 14:08:59] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-21 14:30:43] Requisição recebida - Venda ID: 8
+[2025-06-21 14:30:43] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-24 11:06:33] Requisição recebida - Venda ID: 11
+[2025-06-24 11:06:33] Venda encontrada e enviada com sucesso - Venda ID: 11, Tipo Pagamento: Pix
+[2025-06-24 11:06:38] Requisição recebida - Venda ID: 1
+[2025-06-24 11:06:38] Venda encontrada e enviada com sucesso - Venda ID: 1, Tipo Pagamento: Dinheiro
+[2025-06-27 09:12:49] Requisição recebida - Venda ID: 8
+[2025-06-27 09:12:49] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-06-30 11:43:45] Requisição recebida - Venda ID: 10
+[2025-06-30 11:43:45] Venda encontrada e enviada com sucesso - Venda ID: 10, Tipo Pagamento: Pix
+[2025-06-30 11:43:51] Requisição recebida - Venda ID: 1
+[2025-06-30 11:43:51] Venda encontrada e enviada com sucesso - Venda ID: 1, Tipo Pagamento: Dinheiro
+[2025-06-30 11:43:56] Requisição recebida - Venda ID: 11
+[2025-06-30 11:43:56] Venda encontrada e enviada com sucesso - Venda ID: 11, Tipo Pagamento: Pix
+[2025-07-04 10:18:48] Requisição recebida - Venda ID: 11
+[2025-07-04 10:18:48] Venda encontrada e enviada com sucesso - Venda ID: 11, Tipo Pagamento: Pix
+[2025-07-07 12:07:38] Requisição recebida - Venda ID: 11
+[2025-07-07 12:07:38] Venda encontrada e enviada com sucesso - Venda ID: 11, Tipo Pagamento: Pix
+[2025-08-01 12:19:57] Requisição recebida - Venda ID: 8
+[2025-08-01 12:19:57] Venda encontrada e enviada com sucesso - Venda ID: 8, Tipo Pagamento: Financiamento
+[2025-08-10 15:51:10] Requisição recebida - Venda ID: 89
+[2025-08-10 15:51:10] Venda encontrada e enviada com sucesso - Venda ID: 89, Tipo Pagamento: Dinheiro
+[2025-08-10 15:52:00] Requisição recebida - Venda ID: 89
+[2025-08-10 15:52:00] Venda encontrada e enviada com sucesso - Venda ID: 89, Tipo Pagamento: Dinheiro

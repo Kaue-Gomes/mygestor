@@ -1,0 +1,26 @@
+# Configurações básicas para resolver erro 500
+RewriteEngine On
+
+# Headers de segurança básicos
+Header always set X-Content-Type-Options nosniff
+Header always set X-Frame-Options DENY
+
+# Configurações de PHP
+php_value upload_max_filesize 5M
+php_value post_max_size 6M
+php_value max_execution_time 30
+php_value memory_limit 128M
+
+# Configurações de erro
+php_flag display_errors Off
+php_flag log_errors On
+
+# Rewrite rules
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+# Handler do cPanel
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php82___lsphp .php .php8 .phtml
+</IfModule>

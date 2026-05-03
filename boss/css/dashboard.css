@@ -1,0 +1,496 @@
+    .notification {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        z-index: 9999;
+        min-width: 300px;
+        padding: 15px;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        animation: slideInRight 0.3s ease-out;
+    }
+    
+    .notification-info {
+        background: #d1ecf1;
+        border: 1px solid #bee5eb;
+        color: #0c5460;
+    }
+    
+    .notification-success {
+        background: #d4edda;
+        border: 1px solid #c3e6cb;
+        color: #155724;
+    }
+    
+    .notification-error {
+        background: #f8d7da;
+        border: 1px solid #f5c6cb;
+        color: #721c24;
+    }
+    
+    .notification-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .notification-close {
+        background: none;
+        border: none;
+        font-size: 1.2em;
+        cursor: pointer;
+        padding: 0;
+        margin-left: 10px;
+    }
+    
+    @keyframes slideInRight {
+        from { transform: translateX(100%); opacity: 0; }
+        to { transform: translateX(0); opacity: 1; }
+    }
+    
+    
+        .modal-vendas-pro {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    
+    .modal-header-premium {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.5rem;
+        border-bottom: 1px solid #eee;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+    }
+    
+    .veiculo-title {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin: 0;
+        color: white;
+    }
+    
+    .veiculo-meta {
+        display: flex;
+        gap: 10px;
+        margin-top: 5px;
+    }
+    
+    .veiculo-meta span {
+        background: rgba(255,255,255,0.2);
+        padding: 2px 8px;
+        border-radius: 12px;
+        font-size: 0.8rem;
+    }
+    
+    .financeiro-header {
+        text-align: right;
+    }
+    
+    .valor-principal {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: white;
+    }
+    
+    .lucro-header {
+        margin-top: 5px;
+    }
+    
+    .lucro-header.positivo {
+        color: #28a745;
+    }
+    
+    .lucro-header.negativo {
+        color: #dc3545;
+    }
+    
+    .lucro-valor {
+        font-size: 1.2rem;
+        font-weight: 600;
+    }
+    
+    .margem-valor {
+        font-size: 0.9rem;
+        opacity: 0.8;
+    }
+    
+    .analise-financeira {
+        padding: 1.5rem;
+
+        border-bottom: 1px solid #eee;
+    }
+    
+    .analise-card {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    .analise-item {
+        text-align: center;
+        flex: 1;
+    }
+    
+    .analise-label {
+        font-size: 0.85rem;
+        color: #666;
+        margin-bottom: 5px;
+    }
+    
+    .analise-valor {
+        font-size: 1.1rem;
+        font-weight: 600;
+    }
+    
+    .analise-valor.compra {
+        color: #dc3545;
+    }
+    
+    .analise-valor.venda {
+        color: #007bff;
+    }
+    
+    .analise-valor.lucro.positivo {
+        color: #28a745;
+    }
+    
+    .analise-valor.lucro.negativo {
+        color: #dc3545;
+    }
+    
+    .analise-separator {
+        color: #666;
+        margin: 0 10px;
+    }
+    
+    .modal-body-premium {
+        padding: 1.5rem;
+    }
+    
+    .info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .info-section {
+  
+        border: 1px solid #eee;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+    
+    .section-header {
+        background: #f8f9fa;
+        padding: 1rem;
+        border-bottom: 1px solid #eee;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .section-header h4 {
+        margin: 0;
+        font-size: 1.1rem;
+        color: #333;
+    }
+    
+    .section-header i {
+        color: #667eea;
+    }
+    
+    .section-content {
+        padding: 1rem;
+    }
+    
+    .cliente-profile, .vendedor-profile {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 1rem;
+    }
+    
+    .cliente-avatar, .vendedor-avatar {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background: #667eea;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 1.2rem;
+    }
+    
+    .vendedor-avatar-placeholder {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background: #f8f9fa;
+        color: #666;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+    }
+    
+    .cliente-info h5, .vendedor-info h5 {
+        margin: 0;
+        font-size: 1.1rem;
+      
+    }
+    
+    .cliente-info p, .vendedor-info p {
+        margin: 0;
+        color: #666;
+        font-size: 0.9rem;
+    }
+    
+    .info-list {
+        display: grid;
+        gap: 10px;
+    }
+    
+    .info-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        padding: 8px 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    
+    .info-row:last-child {
+        border-bottom: none;
+    }.info-row.full-width {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .info-row.address-row .info-value {
+        text-align: right;
+        max-width: 60%;
+    }
+    
+    .info-label {
+        font-weight: 500;
+        color: #555;
+        font-size: 0.9rem;
+    }
+    
+    .info-value {
+       
+        font-size: 0.9rem;
+        text-align: right;
+    }
+    
+    .veiculo-foto {
+        margin-bottom: 1rem;
+    }
+    
+    .vehicle-image {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+        border: 1px solid #eee;
+    }
+    
+    .pagamento-tipo {
+        margin-bottom: 1rem;
+    }
+    
+    .tipo-badge {
+        display: inline-block;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        color: white;
+        background: #667eea;
+    }
+    
+    .tipo-badge.cartao {
+        background: #28a745;
+    }
+    
+    .tipo-badge.financiamento {
+        background: #ffc107;
+        color: #333;
+    }
+    
+    .tipo-badge.dinheiro-pix {
+        background: #17a2b8;
+    }
+    
+    .pagamento-detalhes {
+        display: grid;
+        gap: 10px;
+    }
+    
+    .pagamento-info {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 8px 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    
+    .pagamento-info:last-child {
+        border-bottom: none;
+    }
+    
+    .pagamento-label {
+        font-weight: 500;
+        color: #555;
+        font-size: 0.9rem;
+    }
+    
+    .pagamento-valor {
+        
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+    
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1rem;
+        margin-top: 1rem;
+    }
+    
+    .stat-card {
+        background: white;
+        padding: 1rem;
+        border-radius: 8px;
+        text-align: center;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    .stat-value {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #333;
+        margin-bottom: 5px;
+    }
+    
+    .stat-label {
+        font-size: 0.9rem;
+        color: #666;
+    }
+    
+    @media (max-width: 768px) {
+        .modal-header-premium {
+            flex-direction: column;
+            gap: 1rem;
+            text-align: center;
+        }
+        
+        .info-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .analise-card {
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .analise-separator {
+            transform: rotate(90deg);
+        }
+        
+        .info-row {
+            flex-direction: column;
+            gap: 5px;
+            text-align: left;
+        }
+        
+        .info-value {
+            text-align: left !important;
+        }
+    }
+    
+    /* Animações */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    
+    @keyframes slideIn {
+        from { transform: translateX(-10px); opacity: 0; }
+        to { transform: translateX(0); opacity: 1; }
+    }
+    
+    .modal-vendas-pro {
+        animation: fadeIn 0.3s ease-out;
+    }
+    
+    .info-section {
+        animation: slideIn 0.3s ease-out;
+    }
+    
+    .info-section:nth-child(1) { animation-delay: 0.1s; }
+    .info-section:nth-child(2) { animation-delay: 0.2s; }
+    .info-section:nth-child(3) { animation-delay: 0.3s; }
+    .info-section:nth-child(4) { animation-delay: 0.4s; }
+    
+    /* Hover Effects */
+    .info-section:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        transition: all 0.3s ease;
+    }
+    
+    .stat-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        transition: all 0.3s ease;
+    }
+    
+    /* Loading States */
+    .loading-skeleton {
+        background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+        background-size: 200% 100%;
+        animation: loading 1.5s infinite;
+    }
+    
+    @keyframes loading {
+        0% { background-position: 200% 0; }
+        100% { background-position: -200% 0; }
+    }
+    
+    /* Scrollbar customização */
+    .modal-vendas-pro::-webkit-scrollbar {
+        width: 6px;
+    }
+    
+    .modal-vendas-pro::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 10px;
+    }
+    
+    .modal-vendas-pro::-webkit-scrollbar-thumb {
+        background: #c1c1c1;
+        border-radius: 10px;
+    }
+    
+    .modal-vendas-pro::-webkit-scrollbar-thumb:hover {
+        background: #a1a1a1;
+    }
+    .dropdown-buttons {
+    margin: 0 -1rem;
+    padding: 0 1rem;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.card-header button {
+    transition: transform 0.3s ease;
+}
+
+.card-header button.rotated {
+    transform: rotate(45deg);
+}

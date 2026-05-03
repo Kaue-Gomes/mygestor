@@ -1,0 +1,7 @@
+[2025-06-19 11:01:24] ID do usuário não enviado.
+[2025-06-19 11:01:27] Erro geral: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.usuarios' doesn't exist
+[2025-06-20 19:35:25] Senha atual incorreta para user_id: 2
+[2025-06-20 21:40:58] Senha atual incorreta para user_id: 2
+[2025-06-20 21:46:59] Senha atual incorreta para user_id: 2
+[2025-06-20 21:47:57] Senha atual incorreta para user_id: 2
+[2025-06-20 21:52:04] Senha atual incorreta para user_id: 2

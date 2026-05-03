@@ -1,0 +1,20 @@
+[2025-07-04 10:43:35] Iniciando processo de exclusão para veículo ID: 28
+[2025-07-04 10:43:35] Preparando SQL: SELECT COUNT(*) FROM vendas WHERE id_veiculo = :id com parâmetro id=28
+[2025-07-04 10:43:35] Resultado da verificação de vendas: 1 venda(s) encontrada(s) para o veículo ID 28
+[2025-07-04 10:43:35] Falha na exclusão - Veículo ID 28 está vinculado a 1 venda(s)
+[2025-07-04 10:46:08] Iniciando processo de exclusão para veículo ID: 28
+[2025-07-04 10:46:08] Preparando SQL: SELECT COUNT(*) FROM vendas WHERE id_veiculo = :id com parâmetro id=28
+[2025-07-04 10:46:08] Resultado da verificação de vendas: 1 venda(s) encontrada(s) para o veículo ID 28
+[2025-07-04 10:46:08] Falha na exclusão - Veículo ID 28 está vinculado a 1 venda(s)
+[2025-07-04 10:48:06] Iniciando processo de exclusão para veículo ID: 28
+[2025-07-04 10:48:06] Preparando SQL: SELECT COUNT(*) FROM vendas WHERE id_veiculo = :id com parâmetro id=28
+[2025-07-04 10:48:06] Resultado da verificação de vendas: 1 venda(s) encontrada(s) para o veículo ID 28
+[2025-07-04 10:48:06] Excluindo 1 venda(s) relacionada(s) ao veículo ID 28
+[2025-07-04 10:48:06] Venda(s) excluída(s) com sucesso: 1 linha(s)
+[2025-07-04 10:48:06] Preparando SQL de exclusão do veículo: DELETE FROM veiculo WHERE id = :id com parâmetro id=28
+[2025-07-04 10:48:06] SUCESSO - Veículo ID 28 excluído. Linhas afetadas: 1
+[2025-08-07 15:24:38] Iniciando processo de exclusão para veículo ID: 39
+[2025-08-07 15:24:38] Preparando SQL: SELECT COUNT(*) FROM vendas WHERE id_veiculo = :id com parâmetro id=39
+[2025-08-07 15:24:38] Resultado da verificação de vendas: 0 venda(s) encontrada(s) para o veículo ID 39
+[2025-08-07 15:24:38] Preparando SQL de exclusão do veículo: DELETE FROM veiculo WHERE id = :id com parâmetro id=39
+[2025-08-07 15:24:38] SUCESSO - Veículo ID 39 excluído. Linhas afetadas: 1

@@ -1,0 +1,2 @@
+[2025-05-28 15:02:29] - EXCEPTION: Erro no servidor: PDO::__construct(): Argument #1 ($dsn) must be a valid data source name
+[2025-05-28 15:04:37] - SUCESSO: Cliente com ID 37 deletado com sucesso.

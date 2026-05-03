@@ -1,0 +1,49 @@
+[2025-06-21 10:45:54] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:46:09] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:46:24] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:46:31] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:46:47] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:47:02] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:47:17] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:47:20] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:47:35] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:47:49] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:47:51] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:48:06] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:48:21] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:48:36] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:48:51] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:49:10] Erro: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '// Adicionado nome do vendedor
+            FROM vendas v
+            INNER JOI' at line 20
+[2025-06-21 10:49:43] Erro: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.usuarios' doesn't exist

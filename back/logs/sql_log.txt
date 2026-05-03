@@ -1,0 +1,75 @@
+[2025-05-29 22:57:07] SQL Executado: 
+        SELECT 
+            v.data_venda,
+            ve.modelo AS veiculo_modelo,
+            v.valor,
+            v.status,
+            c.nome AS cliente_nome,
+            c.email AS cliente_email
+        FROM vendas v
+        INNER JOIN clientes c ON v.id_cliente = c.id
+        INNER JOIN veiculo ve ON v.id_veiculo = ve.id
+        WHERE v.id_vendedor = 2
+        ORDER BY v.data_venda DESC
+        LIMIT 20
+    
+[2025-05-29 23:05:29] SQL Executado: 
+        SELECT 
+            v.data_venda,
+            ve.modelo AS veiculo_modelo,
+            v.valor,
+            v.status,
+            c.nome AS cliente_nome,
+            c.email AS cliente_email
+        FROM vendas v
+        INNER JOIN clientes c ON v.id_cliente = c.id
+        INNER JOIN veiculo ve ON v.id_veiculo = ve.id
+        WHERE v.id_vendedor = 2
+        ORDER BY v.data_venda DESC
+        LIMIT 20
+    
+[2025-05-29 23:08:53] SQL Executado: 
+        SELECT 
+            v.data_venda,
+            ve.modelo AS veiculo_modelo,
+            v.valor,
+            v.status,
+            c.nome AS cliente_nome,
+            c.email AS cliente_email
+        FROM vendas v
+        INNER JOIN clientes c ON v.id_cliente = c.id
+        INNER JOIN veiculo ve ON v.id_veiculo = ve.id
+        WHERE v.id_vendedor = 2
+        ORDER BY v.data_venda DESC
+        LIMIT 20
+    
+[2025-05-29 23:09:01] SQL Executado: 
+        SELECT 
+            v.data_venda,
+            ve.modelo AS veiculo_modelo,
+            v.valor,
+            v.status,
+            c.nome AS cliente_nome,
+            c.email AS cliente_email
+        FROM vendas v
+        INNER JOIN clientes c ON v.id_cliente = c.id
+        INNER JOIN veiculo ve ON v.id_veiculo = ve.id
+        WHERE v.id_vendedor = 2
+        ORDER BY v.data_venda DESC
+        LIMIT 20
+    
+[2025-05-29 23:12:44] SQL Executado: 
+        SELECT 
+            v.data_venda,
+            ve.modelo AS veiculo_modelo,
+            v.valor,
+            v.status,
+            c.nome AS cliente_nome,
+            c.email AS cliente_email
+        FROM vendas v
+        INNER JOIN clientes c ON v.id_cliente = c.id
+        INNER JOIN veiculo ve ON v.id_veiculo = ve.id
+        WHERE v.id_vendedor = 2
+        ORDER BY v.data_venda DESC
+        LIMIT 20
+    

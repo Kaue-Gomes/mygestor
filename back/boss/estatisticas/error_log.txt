@@ -1,0 +1,8 @@
+2025-07-22 10:51:34 - PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ')) 
+        FROM vendas v
+        JOIN veiculo ve ON ve.id = v.id_veiculo
+   ' at line 1
+2025-07-22 10:51:38 - PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ')) 
+        FROM vendas v
+        JOIN veiculo ve ON ve.id = v.id_veiculo
+   ' at line 1

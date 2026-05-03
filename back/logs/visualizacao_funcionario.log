@@ -1,0 +1,198 @@
+[2025-06-24 12:34:41] Requisição recebida. ID informado: 3
+[2025-06-24 12:34:41] Iniciando consulta no banco de dados para ID: 3
+[2025-06-24 12:34:41] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=3
+[2025-06-24 12:34:41] Funcionário encontrado: {"id":3,"nome":"Example","email":"adm@gmail.com","departamento":"Vendas","status":"Ativo"}
+[2025-06-24 12:34:41] Finalizando com sucesso para ID: 3
+[2025-06-24 14:05:39] Requisição recebida. ID informado: 2
+[2025-06-24 14:05:39] Iniciando consulta no banco de dados para ID: 2
+[2025-06-24 14:05:39] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-24 14:05:39] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-24 14:05:39] Finalizando com sucesso para ID: 2
+[2025-06-24 14:16:02] Requisição recebida. ID informado: 2
+[2025-06-24 14:16:02] Iniciando consulta no banco de dados para ID: 2
+[2025-06-24 14:16:02] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-24 14:16:02] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-24 14:16:02] Finalizando com sucesso para ID: 2
+[2025-06-24 14:19:37] Requisição recebida. ID informado: 3
+[2025-06-24 14:19:37] Iniciando consulta no banco de dados para ID: 3
+[2025-06-24 14:19:37] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=3
+[2025-06-24 14:19:37] Funcionário encontrado: {"id":3,"nome":"Example","email":"adm@gmail.com","departamento":"Vendas","status":"Ativo"}
+[2025-06-24 14:19:37] Finalizando com sucesso para ID: 3
+[2025-06-24 14:35:44] Requisição recebida. ID informado: 3
+[2025-06-24 14:35:44] Iniciando consulta no banco de dados para ID: 3
+[2025-06-24 14:35:44] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=3
+[2025-06-24 14:35:44] Funcionário encontrado: {"id":3,"nome":"Example","email":"adm@gmail.com","departamento":"Vendas","status":"Ativo"}
+[2025-06-24 14:35:44] Finalizando com sucesso para ID: 3
+[2025-06-24 14:44:02] Requisição recebida. ID informado: 3
+[2025-06-24 14:44:02] Iniciando consulta no banco de dados para ID: 3
+[2025-06-24 14:44:02] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=3
+[2025-06-24 14:44:02] Funcionário encontrado: {"id":3,"nome":"Example","email":"adm@gmail.com","departamento":"Vendas","status":"Ativo"}
+[2025-06-24 14:44:02] Finalizando com sucesso para ID: 3
+[2025-06-24 15:10:54] Requisição recebida. ID informado: 2
+[2025-06-24 15:10:54] Iniciando consulta no banco de dados para ID: 2
+[2025-06-24 15:10:54] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-24 15:10:54] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-24 15:10:54] Finalizando com sucesso para ID: 2
+[2025-06-24 15:13:15] Requisição recebida. ID informado: 2
+[2025-06-24 15:13:15] Iniciando consulta no banco de dados para ID: 2
+[2025-06-24 15:13:15] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-24 15:13:15] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-24 15:13:15] Finalizando com sucesso para ID: 2
+[2025-06-24 15:13:15] Requisição recebida. ID informado: 2
+[2025-06-24 15:13:15] Iniciando consulta no banco de dados para ID: 2
+[2025-06-24 15:13:15] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-24 15:13:15] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-24 15:13:15] Finalizando com sucesso para ID: 2
+[2025-06-24 15:15:28] Requisição recebida. ID informado: 2
+[2025-06-24 15:15:28] Iniciando consulta no banco de dados para ID: 2
+[2025-06-24 15:15:28] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-24 15:15:28] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-24 15:15:28] Finalizando com sucesso para ID: 2
+[2025-06-24 15:18:21] Requisição recebida. ID informado: 2
+[2025-06-24 15:18:21] Iniciando consulta no banco de dados para ID: 2
+[2025-06-24 15:18:21] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-24 15:18:21] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-24 15:18:21] Finalizando com sucesso para ID: 2
+[2025-06-24 15:19:12] Requisição recebida. ID informado: 2
+[2025-06-24 15:19:12] Iniciando consulta no banco de dados para ID: 2
+[2025-06-24 15:19:12] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-24 15:19:12] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-24 15:19:12] Finalizando com sucesso para ID: 2
+[2025-06-30 09:33:05] Requisição recebida. ID informado: 2
+[2025-06-30 09:33:05] Iniciando consulta no banco de dados para ID: 2
+[2025-06-30 09:33:05] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-30 09:33:05] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-30 09:33:05] Finalizando com sucesso para ID: 2
+[2025-06-30 09:33:55] Requisição recebida. ID informado: 2
+[2025-06-30 09:33:55] Iniciando consulta no banco de dados para ID: 2
+[2025-06-30 09:33:55] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-30 09:33:55] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-30 09:33:55] Finalizando com sucesso para ID: 2
+[2025-06-30 11:30:54] Requisição recebida. ID informado: 2
+[2025-06-30 11:30:54] Iniciando consulta no banco de dados para ID: 2
+[2025-06-30 11:30:54] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-30 11:30:54] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-30 11:30:54] Finalizando com sucesso para ID: 2
+[2025-06-30 11:31:51] Requisição recebida. ID informado: 2
+[2025-06-30 11:31:51] Iniciando consulta no banco de dados para ID: 2
+[2025-06-30 11:31:51] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-30 11:31:51] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-30 11:31:51] Finalizando com sucesso para ID: 2
+[2025-06-30 11:34:32] Requisição recebida. ID informado: 2
+[2025-06-30 11:34:32] Iniciando consulta no banco de dados para ID: 2
+[2025-06-30 11:34:32] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=2
+[2025-06-30 11:34:32] Funcionário encontrado: {"id":2,"nome":"vendedor","email":"vendedor@gmail.com","departamento":"vendas","status":"Ativo"}
+[2025-06-30 11:34:32] Finalizando com sucesso para ID: 2
+[2025-06-30 11:39:19] Requisição recebida. ID informado: 4
+[2025-06-30 11:39:19] Iniciando consulta no banco de dados para ID: 4
+[2025-06-30 11:39:19] SQL Preparado: SELECT 
+                u.id, u.nome, u.email, u.telefone, u.departamento, 
+                u.status, u.cpf, u.rg, u.data_nascimento, u.foto, u.tempo_empresa,
+                e.cep, e.rua, e.numero, e.referencia, e.bairro, e.cidade, e.uf
+            FROM usuario u 
+            LEFT JOIN endereco e ON u.id_endereco = e.id 
+            WHERE u.id = :id | Parametros: id=4
+[2025-06-30 11:39:19] Funcionário encontrado: {"id":4,"nome":"OutroExemplo","email":"admqq@gmail.com","departamento":"Vendas","status":"Ativo"}
+[2025-06-30 11:39:19] Finalizando com sucesso para ID: 4

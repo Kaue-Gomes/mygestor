@@ -1,0 +1,268 @@
+[2025-08-08 17:07:42] Ação solicitada: verify
+[2025-08-08 17:07:42] Falha na verificação do token: Expired token
+[2025-08-08 17:08:56] Ação solicitada: verify
+[2025-08-08 17:08:56] Falha na verificação do token: Expired token
+[2025-08-08 17:09:33] Ação solicitada: generate
+[2025-08-08 17:09:33] Token gerado para: a@a
+[2025-08-08 17:09:33] Ação solicitada: verify
+[2025-08-08 17:09:33] Token verificado com sucesso para: a@a
+[2025-08-08 17:09:50] Ação solicitada: verify
+[2025-08-08 17:09:50] Token verificado com sucesso para: a@a
+[2025-08-08 17:09:51] Ação solicitada: verify
+[2025-08-08 17:09:51] Token verificado com sucesso para: a@a
+[2025-08-08 17:09:52] Ação solicitada: verify
+[2025-08-08 17:09:52] Token verificado com sucesso para: a@a
+[2025-08-08 17:09:56] Ação solicitada: verify
+[2025-08-08 17:09:56] Token verificado com sucesso para: a@a
+[2025-08-08 17:18:45] Ação solicitada: verify
+[2025-08-08 17:18:45] Token verificado com sucesso para: a@a
+[2025-08-08 17:19:08] Ação solicitada: generate
+[2025-08-08 17:19:08] Token gerado para: taglyanevasconcelos@gmail.com
+[2025-08-08 17:45:30] Ação solicitada: verify
+[2025-08-08 17:45:30] Token verificado com sucesso para: taglyanevasconcelos@gmail.com
+[2025-08-08 17:45:31] Ação solicitada: verify
+[2025-08-08 17:45:31] Token verificado com sucesso para: taglyanevasconcelos@gmail.com
+[2025-08-09 12:02:26] Ação solicitada: generate
+[2025-08-09 12:02:26] Token gerado para: a@a
+[2025-08-09 12:02:27] Ação solicitada: verify
+[2025-08-09 12:02:27] Token verificado com sucesso para: a@a
+[2025-08-09 12:11:55] Ação solicitada: verify
+[2025-08-09 12:11:55] Token verificado com sucesso para: a@a
+[2025-08-10 10:07:12] Ação solicitada: verify
+[2025-08-10 10:07:12] Falha na verificação do token: Expired token
+[2025-08-10 10:07:17] Ação solicitada: generate
+[2025-08-10 10:07:17] Token gerado para: a@a
+[2025-08-10 10:07:18] Ação solicitada: verify
+[2025-08-10 10:07:18] Token verificado com sucesso para: a@a
+[2025-08-10 10:24:31] Ação solicitada: verify
+[2025-08-10 10:24:31] Token verificado com sucesso para: a@a
+[2025-08-10 10:34:43] Ação solicitada: verify
+[2025-08-10 10:34:43] Token verificado com sucesso para: a@a
+[2025-08-10 10:34:43] Ação solicitada: verify
+[2025-08-10 10:34:43] Token verificado com sucesso para: a@a
+[2025-08-10 10:49:51] Ação solicitada: verify
+[2025-08-10 10:49:51] Token verificado com sucesso para: a@a
+[2025-08-10 10:58:35] Ação solicitada: verify
+[2025-08-10 10:58:35] Token verificado com sucesso para: a@a
+[2025-08-10 10:59:25] Ação solicitada: verify
+[2025-08-10 10:59:25] Token verificado com sucesso para: a@a
+[2025-08-10 11:12:14] Ação solicitada: verify
+[2025-08-10 11:12:14] Falha na verificação do token: Expired token
+[2025-08-10 11:12:15] Ação solicitada: generate
+[2025-08-10 11:12:15] Token gerado para: a@a
+[2025-08-10 11:12:16] Ação solicitada: verify
+[2025-08-10 11:12:16] Token verificado com sucesso para: a@a
+[2025-08-10 11:12:21] Ação solicitada: verify
+[2025-08-10 11:12:21] Token verificado com sucesso para: a@a
+[2025-08-10 11:32:58] Ação solicitada: verify
+[2025-08-10 11:32:58] Token verificado com sucesso para: a@a
+[2025-08-10 11:36:29] Ação solicitada: verify
+[2025-08-10 11:36:29] Token verificado com sucesso para: a@a
+[2025-08-10 11:53:18] Ação solicitada: verify
+[2025-08-10 11:53:18] Token verificado com sucesso para: a@a
+[2025-08-10 11:55:05] Ação solicitada: verify
+[2025-08-10 11:55:05] Token verificado com sucesso para: a@a
+[2025-08-10 12:27:15] Ação solicitada: verify
+[2025-08-10 12:27:15] Falha na verificação do token: Expired token
+[2025-08-10 12:27:16] Ação solicitada: generate
+[2025-08-10 12:27:16] Token gerado para: a@a
+[2025-08-10 12:27:17] Ação solicitada: verify
+[2025-08-10 12:27:17] Token verificado com sucesso para: a@a
+[2025-08-10 12:27:43] Ação solicitada: verify
+[2025-08-10 12:27:43] Token verificado com sucesso para: a@a
+[2025-08-10 12:32:32] Ação solicitada: verify
+[2025-08-10 12:32:32] Token verificado com sucesso para: a@a
+[2025-08-10 12:36:02] Ação solicitada: verify
+[2025-08-10 12:36:02] Token verificado com sucesso para: a@a
+[2025-08-10 12:42:00] Ação solicitada: verify
+[2025-08-10 12:42:00] Token verificado com sucesso para: a@a
+[2025-08-10 14:26:19] Ação solicitada: verify
+[2025-08-10 14:26:19] Falha na verificação do token: Expired token
+[2025-08-10 14:26:24] Ação solicitada: verify
+[2025-08-10 14:26:24] Falha na verificação do token: Expired token
+[2025-08-10 14:26:29] Ação solicitada: generate
+[2025-08-10 14:26:29] Token gerado para: a@a
+[2025-08-10 14:26:29] Ação solicitada: verify
+[2025-08-10 14:26:29] Token verificado com sucesso para: a@a
+[2025-08-10 14:26:35] Ação solicitada: verify
+[2025-08-10 14:26:35] Token verificado com sucesso para: a@a
+[2025-08-10 14:26:54] Ação solicitada: verify
+[2025-08-10 14:26:54] Token verificado com sucesso para: a@a
+[2025-08-10 14:31:31] Ação solicitada: verify
+[2025-08-10 14:31:31] Token verificado com sucesso para: a@a
+[2025-08-10 14:37:05] Ação solicitada: verify
+[2025-08-10 14:37:05] Token verificado com sucesso para: a@a
+[2025-08-10 14:37:07] Ação solicitada: verify
+[2025-08-10 14:37:07] Token verificado com sucesso para: a@a
+[2025-08-10 14:37:24] Ação solicitada: verify
+[2025-08-10 14:37:24] Token verificado com sucesso para: a@a
+[2025-08-10 14:37:24] Ação solicitada: verify
+[2025-08-10 14:37:24] Token verificado com sucesso para: a@a
+[2025-08-10 14:37:52] Ação solicitada: verify
+[2025-08-10 14:37:52] Token verificado com sucesso para: a@a
+[2025-08-10 14:38:41] Ação solicitada: verify
+[2025-08-10 14:38:41] Token verificado com sucesso para: a@a
+[2025-08-10 14:38:44] Ação solicitada: verify
+[2025-08-10 14:38:44] Token verificado com sucesso para: a@a
+[2025-08-10 14:38:47] Ação solicitada: verify
+[2025-08-10 14:38:47] Token verificado com sucesso para: a@a
+[2025-08-10 14:38:52] Ação solicitada: verify
+[2025-08-10 14:38:52] Token verificado com sucesso para: a@a
+[2025-08-10 14:38:53] Ação solicitada: verify
+[2025-08-10 14:38:53] Token verificado com sucesso para: a@a
+[2025-08-10 14:54:53] Ação solicitada: verify
+[2025-08-10 14:54:53] Token verificado com sucesso para: a@a
+[2025-08-10 14:58:02] Ação solicitada: verify
+[2025-08-10 14:58:02] Token verificado com sucesso para: a@a
+[2025-08-10 14:58:04] Ação solicitada: verify
+[2025-08-10 14:58:04] Token verificado com sucesso para: a@a
+[2025-08-10 14:58:07] Ação solicitada: verify
+[2025-08-10 14:58:07] Token verificado com sucesso para: a@a
+[2025-08-10 14:58:13] Ação solicitada: verify
+[2025-08-10 14:58:13] Token verificado com sucesso para: a@a
+[2025-08-10 15:01:10] Ação solicitada: verify
+[2025-08-10 15:01:10] Token verificado com sucesso para: a@a
+[2025-08-10 15:01:21] Ação solicitada: verify
+[2025-08-10 15:01:21] Token verificado com sucesso para: a@a
+[2025-08-10 15:02:38] Ação solicitada: verify
+[2025-08-10 15:02:38] Token verificado com sucesso para: a@a
+[2025-08-10 15:02:49] Ação solicitada: verify
+[2025-08-10 15:02:49] Token verificado com sucesso para: a@a
+[2025-08-10 15:02:53] Ação solicitada: verify
+[2025-08-10 15:02:53] Token verificado com sucesso para: a@a
+[2025-08-10 15:03:05] Ação solicitada: verify
+[2025-08-10 15:03:05] Token verificado com sucesso para: a@a
+[2025-08-10 15:03:11] Ação solicitada: verify
+[2025-08-10 15:03:11] Token verificado com sucesso para: a@a
+[2025-08-10 15:06:34] Ação solicitada: verify
+[2025-08-10 15:06:34] Token verificado com sucesso para: a@a
+[2025-08-10 15:07:25] Ação solicitada: verify
+[2025-08-10 15:07:25] Token verificado com sucesso para: a@a
+[2025-08-10 15:07:49] Ação solicitada: verify
+[2025-08-10 15:07:49] Token verificado com sucesso para: a@a
+[2025-08-10 15:08:02] Ação solicitada: verify
+[2025-08-10 15:08:02] Token verificado com sucesso para: a@a
+[2025-08-10 15:13:14] Ação solicitada: verify
+[2025-08-10 15:13:14] Token verificado com sucesso para: a@a
+[2025-08-10 15:18:46] Ação solicitada: verify
+[2025-08-10 15:18:46] Token verificado com sucesso para: a@a
+[2025-08-10 15:20:10] Ação solicitada: verify
+[2025-08-10 15:20:10] Token verificado com sucesso para: a@a
+[2025-08-10 15:21:25] Ação solicitada: verify
+[2025-08-10 15:21:25] Token verificado com sucesso para: a@a
+[2025-08-10 15:28:02] Ação solicitada: verify
+[2025-08-10 15:28:02] Falha na verificação do token: Expired token
+[2025-08-10 15:28:03] Ação solicitada: generate
+[2025-08-10 15:28:03] Token gerado para: a@a
+[2025-08-10 15:28:04] Ação solicitada: verify
+[2025-08-10 15:28:04] Token verificado com sucesso para: a@a
+[2025-08-10 15:28:06] Ação solicitada: verify
+[2025-08-10 15:28:06] Token verificado com sucesso para: a@a
+[2025-08-10 15:28:18] Ação solicitada: verify
+[2025-08-10 15:28:18] Token verificado com sucesso para: a@a
+[2025-08-10 15:31:03] Ação solicitada: verify
+[2025-08-10 15:31:03] Token verificado com sucesso para: a@a
+[2025-08-10 15:31:28] Ação solicitada: verify
+[2025-08-10 15:31:28] Token verificado com sucesso para: a@a
+[2025-08-10 15:31:53] Ação solicitada: verify
+[2025-08-10 15:31:53] Token verificado com sucesso para: a@a
+[2025-08-10 15:34:59] Ação solicitada: verify
+[2025-08-10 15:34:59] Token verificado com sucesso para: a@a
+[2025-08-10 15:35:35] Ação solicitada: verify
+[2025-08-10 15:35:35] Token verificado com sucesso para: a@a
+[2025-08-10 15:35:54] Ação solicitada: verify
+[2025-08-10 15:35:54] Token verificado com sucesso para: a@a
+[2025-08-10 15:37:55] Ação solicitada: verify
+[2025-08-10 15:37:55] Token verificado com sucesso para: a@a
+[2025-08-10 15:38:48] Ação solicitada: verify
+[2025-08-10 15:38:48] Token verificado com sucesso para: a@a
+[2025-08-10 15:42:28] Ação solicitada: verify
+[2025-08-10 15:42:28] Token verificado com sucesso para: a@a
+[2025-08-10 15:43:33] Ação solicitada: verify
+[2025-08-10 15:43:33] Token verificado com sucesso para: a@a
+[2025-08-10 15:44:07] Ação solicitada: verify
+[2025-08-10 15:44:07] Token verificado com sucesso para: a@a
+[2025-08-10 15:45:32] Ação solicitada: verify
+[2025-08-10 15:45:32] Token verificado com sucesso para: a@a
+[2025-08-10 15:45:40] Ação solicitada: verify
+[2025-08-10 15:45:40] Token verificado com sucesso para: a@a
+[2025-08-10 15:45:49] Ação solicitada: verify
+[2025-08-10 15:45:49] Token verificado com sucesso para: a@a
+[2025-08-10 15:47:08] Ação solicitada: verify
+[2025-08-10 15:47:08] Token verificado com sucesso para: a@a
+[2025-08-10 15:47:29] Ação solicitada: generate
+[2025-08-10 15:47:29] Token gerado para: a@a
+[2025-08-10 15:47:29] Ação solicitada: verify
+[2025-08-10 15:47:29] Token verificado com sucesso para: a@a
+[2025-08-10 15:48:36] Ação solicitada: verify
+[2025-08-10 15:48:36] Token verificado com sucesso para: a@a
+[2025-08-10 15:48:43] Ação solicitada: verify
+[2025-08-10 15:48:43] Token verificado com sucesso para: a@a
+[2025-08-10 15:48:48] Ação solicitada: verify
+[2025-08-10 15:48:48] Token verificado com sucesso para: a@a
+[2025-08-10 15:48:56] Ação solicitada: verify
+[2025-08-10 15:48:56] Token verificado com sucesso para: a@a
+[2025-08-10 15:48:57] Ação solicitada: verify
+[2025-08-10 15:48:57] Token verificado com sucesso para: a@a
+[2025-08-10 15:51:03] Ação solicitada: generate
+[2025-08-10 15:51:03] Token gerado para: taglyanevasconcelos@gmail.com
+[2025-08-10 15:55:17] Ação solicitada: verify
+[2025-08-10 15:55:17] Token verificado com sucesso para: taglyanevasconcelos@gmail.com
+[2025-08-13 07:54:03] Ação solicitada: verify
+[2025-08-13 07:54:03] Falha na verificação do token: Expired token
+[2025-08-13 08:04:41] Ação solicitada: verify
+[2025-08-13 08:04:41] Falha na verificação do token: Expired token
+[2025-08-13 08:04:48] Ação solicitada: generate
+[2025-08-13 08:04:48] Token gerado para: taglyanevasconcelos@gmail.com
+[2025-08-13 11:42:45] Ação solicitada: verify
+[2025-08-13 11:42:45] Falha na verificação do token: Expired token
+[2025-08-13 11:43:15] Ação solicitada: generate
+[2025-08-13 11:43:15] Token gerado para: a@a
+[2025-08-13 11:43:16] Ação solicitada: verify
+[2025-08-13 11:43:16] Token verificado com sucesso para: a@a
+[2025-08-13 12:35:20] Ação solicitada: verify
+[2025-08-13 12:35:20] Token verificado com sucesso para: a@a
+[2025-08-13 12:49:06] Ação solicitada: verify
+[2025-08-13 12:49:06] Falha na verificação do token: Expired token
+[2025-08-13 14:29:20] Ação solicitada: verify
+[2025-08-13 14:29:20] Falha na verificação do token: Expired token
+[2025-08-13 14:49:42] Ação solicitada: generate
+[2025-08-13 14:49:42] Token gerado para: taglyanevasconcelos@gmail.com
+[2025-08-13 14:52:55] Ação solicitada: verify
+[2025-08-13 14:52:55] Falha na verificação do token: Expired token
+[2025-08-13 14:52:56] Ação solicitada: generate
+[2025-08-13 14:52:56] Token gerado para: a@a
+[2025-08-13 14:52:56] Ação solicitada: verify
+[2025-08-13 14:52:56] Token verificado com sucesso para: a@a
+[2025-08-13 15:00:05] Ação solicitada: verify
+[2025-08-13 15:00:05] Token verificado com sucesso para: a@a
+[2025-08-13 15:00:36] Ação solicitada: verify
+[2025-08-13 15:00:36] Token verificado com sucesso para: a@a
+[2025-08-13 15:01:01] Ação solicitada: verify
+[2025-08-13 15:01:01] Token verificado com sucesso para: a@a
+[2025-08-13 15:01:06] Ação solicitada: verify
+[2025-08-13 15:01:06] Token verificado com sucesso para: a@a
+[2025-08-13 15:01:11] Ação solicitada: verify
+[2025-08-13 15:01:11] Token verificado com sucesso para: a@a
+[2025-08-13 15:01:23] Ação solicitada: verify
+[2025-08-13 15:01:23] Token verificado com sucesso para: a@a
+[2025-08-13 19:46:19] Ação solicitada: verify
+[2025-08-13 19:46:19] Falha na verificação do token: Expired token
+[2025-08-13 19:48:05] Ação solicitada: generate
+[2025-08-13 19:48:05] Token gerado para: a@a
+[2025-08-13 19:48:06] Ação solicitada: verify
+[2025-08-13 19:48:06] Token verificado com sucesso para: a@a
+[2025-08-13 19:51:35] Ação solicitada: verify
+[2025-08-13 19:51:35] Token verificado com sucesso para: a@a
+[2026-05-03 10:56:12] Ação solicitada: generate
+[2026-05-03 10:56:12] Token gerado para: admin@exemplo.com
+[2026-05-03 10:56:13] Ação solicitada: verify
+[2026-05-03 10:56:13] Token verificado com sucesso para: admin@exemplo.com
+[2026-05-03 10:56:31] Ação solicitada: verify
+[2026-05-03 10:56:31] Token verificado com sucesso para: admin@exemplo.com
+[2026-05-03 10:56:46] Ação solicitada: verify
+[2026-05-03 10:56:46] Token verificado com sucesso para: admin@exemplo.com
+[2026-05-03 10:56:59] Ação solicitada: verify
+[2026-05-03 10:56:59] Token verificado com sucesso para: admin@exemplo.com
+[2026-05-03 20:07:02] Ação solicitada: verify
+[2026-05-03 20:07:02] Falha na verificação do token: Expired token

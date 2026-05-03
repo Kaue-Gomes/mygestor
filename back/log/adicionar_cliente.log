@@ -1,0 +1,13 @@
+[2025-06-22 21:48:20] Erro ao adicionar cliente: A senha deve ter pelo menos 8 caracteres.
+[2025-06-22 21:48:33] Erro ao adicionar cliente: A senha deve ter pelo menos 8 caracteres.
+[2025-06-24 11:50:49] Erro ao adicionar cliente: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-06-24 11:52:31] Erro ao adicionar cliente: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-06-24 11:54:08] Erro ao adicionar cliente: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens
+[2025-06-24 12:01:25] Erro ao adicionar cliente: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'foto' cannot be null
+[2025-06-24 12:01:44] Novo cliente adicionado com sucesso: Email=adm@gmail.com
+[2025-06-30 08:59:51] Erro ao adicionar cliente: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'foto' cannot be null
+[2025-06-30 09:20:27] Novo cliente adicionado com sucesso: Email=admqq@gmail.com
+[2025-06-30 10:44:13] Erro ao adicionar cliente: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'rg' cannot be null
+[2025-06-30 10:44:26] Erro ao adicionar cliente: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'rg' cannot be null
+[2025-06-30 10:44:38] Erro ao adicionar cliente: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'rg' cannot be null
+[2025-06-30 10:45:15] Erro ao adicionar cliente: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'rg' cannot be null

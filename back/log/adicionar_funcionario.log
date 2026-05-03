@@ -1,0 +1,2 @@
+[2025-06-30 10:49:30] Erro ao adicionar funcionario: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'foto' cannot be null
+[2025-06-30 10:50:46] Novo funcionario adicionado com sucesso: Email=ga@gmail.com

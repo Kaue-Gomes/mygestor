@@ -1,0 +1,327 @@
+[2025-05-06 15:44:23] Consulta solicitada para ID: 25
+[2025-05-06 15:44:23] Erro ao buscar dados do veículo ID 25: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.marcas' doesn't exist
+[2025-05-06 15:45:18] Consulta solicitada para ID: 25
+[2025-05-06 15:45:18] Erro ao buscar dados do veículo ID 25: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.marca' doesn't exist
+[2025-05-06 15:45:24] Consulta solicitada para ID: 25
+[2025-05-06 15:45:24] Erro ao buscar dados do veículo ID 25: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'codesk96_mygestor.marca' doesn't exist
+[2025-05-06 15:48:58] Consulta solicitada para ID: 25
+[2025-05-06 15:48:58] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-06 15:55:11] Consulta solicitada para ID: 25
+[2025-05-06 15:55:11] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-06 15:55:27] Consulta solicitada para ID: 26
+[2025-05-06 15:55:27] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-06 15:55:36] Consulta solicitada para ID: 26
+[2025-05-06 15:55:36] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-06 16:00:11] Consulta solicitada para ID: 24
+[2025-05-06 16:00:11] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-06 16:00:11] Consulta solicitada para ID: 24
+[2025-05-06 16:00:11] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-06 16:06:57] Consulta solicitada para ID: 26
+[2025-05-06 16:06:57] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-06 16:09:37] Consulta solicitada para ID: 24
+[2025-05-06 16:09:37] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-06 16:09:44] Consulta solicitada para ID: 24
+[2025-05-06 16:09:44] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-06 16:16:48] Consulta solicitada para ID: 25
+[2025-05-06 16:16:48] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-06 16:16:53] Consulta solicitada para ID: 24
+[2025-05-06 16:16:53] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-06 16:28:09] Consulta solicitada para ID: 24
+[2025-05-06 16:28:09] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-06 16:53:06] Consulta solicitada para ID: 24
+[2025-05-06 16:53:06] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-06 16:53:11] Consulta solicitada para ID: 24
+[2025-05-06 16:53:11] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-06 16:53:21] Consulta solicitada para ID: 26
+[2025-05-06 16:53:21] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-06 16:56:52] Consulta solicitada para ID: 24
+[2025-05-06 16:56:52] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-06 16:58:09] Consulta solicitada para ID: 26
+[2025-05-06 16:58:09] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-06 16:59:04] Consulta solicitada para ID: 26
+[2025-05-06 16:59:04] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-06 16:59:10] Consulta solicitada para ID: 26
+[2025-05-06 16:59:10] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-07 13:04:28] Consulta solicitada para ID: 25
+[2025-05-07 13:04:28] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:04:54] Consulta solicitada para ID: 25
+[2025-05-07 13:04:54] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:09:57] Consulta solicitada para ID: 25
+[2025-05-07 13:09:57] Consulta solicitada para ID: 25
+[2025-05-07 13:09:57] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:09:57] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:11:46] Consulta solicitada para ID: 25
+[2025-05-07 13:11:46] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:11:46] Consulta solicitada para ID: 25
+[2025-05-07 13:11:46] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:12:01] Consulta solicitada para ID: 25
+[2025-05-07 13:12:01] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:12:01] Consulta solicitada para ID: 25
+[2025-05-07 13:12:01] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:13:11] Consulta solicitada para ID: 25
+[2025-05-07 13:13:11] Consulta solicitada para ID: 25
+[2025-05-07 13:13:11] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:13:11] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:13:38] Consulta solicitada para ID: 25
+[2025-05-07 13:13:38] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:13:38] Consulta solicitada para ID: 25
+[2025-05-07 13:13:38] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:14:00] Consulta solicitada para ID: 25
+[2025-05-07 13:14:00] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:14:00] Consulta solicitada para ID: 25
+[2025-05-07 13:14:00] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:19:51] Consulta solicitada para ID: 25
+[2025-05-07 13:19:51] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:19:51] Consulta solicitada para ID: 25
+[2025-05-07 13:19:51] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:20:03] Consulta solicitada para ID: 25
+[2025-05-07 13:20:03] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 13:20:03] Consulta solicitada para ID: 25
+[2025-05-07 13:20:03] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 17:23:16] Consulta solicitada para ID: 26
+[2025-05-07 17:23:16] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-07 17:23:16] Consulta solicitada para ID: 26
+[2025-05-07 17:23:16] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-07 17:34:33] Consulta solicitada para ID: 25
+[2025-05-07 17:34:33] Consulta solicitada para ID: 25
+[2025-05-07 17:34:33] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 17:34:33] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 17:34:49] Consulta solicitada para ID: 25
+[2025-05-07 17:34:49] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 17:34:52] Consulta solicitada para ID: 25
+[2025-05-07 17:34:52] Consulta solicitada para ID: 25
+[2025-05-07 17:34:52] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 17:34:52] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 17:41:55] Consulta solicitada para ID: 25
+[2025-05-07 17:41:55] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 17:43:49] Consulta solicitada para ID: 25
+[2025-05-07 17:43:49] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 17:46:39] Requisição inválida recebida.
+[2025-05-07 17:48:08] Consulta solicitada para ID: 26
+[2025-05-07 17:48:08] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-07 17:49:14] Consulta solicitada para ID: 26
+[2025-05-07 17:49:14] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-07 17:49:36] Consulta solicitada para ID: 25
+[2025-05-07 17:49:36] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 17:51:51] Consulta solicitada para ID: 25
+[2025-05-07 17:51:51] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 17:55:28] Consulta solicitada para ID: 25
+[2025-05-07 17:55:28] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 17:55:35] Consulta solicitada para ID: 25
+[2025-05-07 17:55:35] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-07 20:53:07] Requisição inválida recebida.
+[2025-05-08 00:32:12] Consulta solicitada para ID: 26
+[2025-05-08 00:32:12] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-08 00:32:23] Consulta solicitada para ID: 26
+[2025-05-08 00:32:23] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-08 00:41:44] Consulta solicitada para ID: 24
+[2025-05-08 00:41:44] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-08 00:45:49] Consulta solicitada para ID: 27
+[2025-05-08 00:45:49] Dados retornados com sucesso para o veículo ID: 27
+[2025-05-08 00:55:17] Consulta solicitada para ID: 27
+[2025-05-08 00:55:17] Dados retornados com sucesso para o veículo ID: 27
+[2025-05-08 00:59:13] Consulta solicitada para ID: 24
+[2025-05-08 00:59:13] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-08 01:05:06] Consulta solicitada para ID: 25
+[2025-05-08 01:05:06] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-08 01:17:06] Requisição inválida recebida.
+[2025-05-08 01:17:21] Requisição inválida recebida.
+[2025-05-08 01:17:26] Consulta solicitada para ID: 25
+[2025-05-08 01:17:26] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-08 01:25:54] Consulta solicitada para ID: 24
+[2025-05-08 01:25:54] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-08 01:27:54] Requisição inválida recebida.
+[2025-05-08 11:47:48] Consulta solicitada para ID: 25
+[2025-05-08 11:47:48] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-08 17:27:21] Requisição inválida recebida.
+[2025-05-09 13:23:12] Consulta solicitada para ID: 24
+[2025-05-09 13:23:12] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-09 13:30:48] Consulta solicitada para ID: 24
+[2025-05-09 13:30:48] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-09 13:30:51] Consulta solicitada para ID: 27
+[2025-05-09 13:30:51] Dados retornados com sucesso para o veículo ID: 27
+[2025-05-09 13:30:54] Consulta solicitada para ID: 26
+[2025-05-09 13:30:54] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-09 13:52:10] Consulta solicitada para ID: 24
+[2025-05-09 13:52:10] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-09 13:53:52] Consulta solicitada para ID: 27
+[2025-05-09 13:53:52] Dados retornados com sucesso para o veículo ID: 27
+[2025-05-09 13:59:45] Requisição inválida recebida.
+[2025-05-09 13:59:45] Requisição inválida recebida.
+[2025-05-09 13:59:46] Requisição inválida recebida.
+[2025-05-09 13:59:46] Requisição inválida recebida.
+[2025-05-09 13:59:47] Requisição inválida recebida.
+[2025-05-09 13:59:47] Requisição inválida recebida.
+[2025-05-09 13:59:47] Requisição inválida recebida.
+[2025-05-09 13:59:48] Requisição inválida recebida.
+[2025-05-09 13:59:48] Requisição inválida recebida.
+[2025-05-09 14:00:02] Requisição inválida recebida.
+[2025-05-09 14:02:55] Requisição inválida recebida.
+[2025-05-09 14:03:44] Requisição inválida recebida.
+[2025-05-09 14:03:54] Requisição inválida recebida.
+[2025-05-09 14:04:26] Requisição inválida recebida.
+[2025-05-09 14:05:45] Requisição inválida recebida.
+[2025-05-09 14:05:52] Requisição inválida recebida.
+[2025-05-09 14:06:38] Requisição inválida recebida.
+[2025-05-09 14:08:08] Requisição inválida recebida.
+[2025-05-09 14:18:20] Consulta solicitada para ID: 25 via GET
+[2025-05-09 14:18:20] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-09 14:18:20] Consulta solicitada para ID: 25 via GET
+[2025-05-09 14:18:20] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-09 14:18:20] Consulta solicitada para ID: 25 via GET
+[2025-05-09 14:18:20] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-09 14:18:20] Consulta solicitada para ID: 25 via GET
+[2025-05-09 14:18:20] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-09 14:19:05] Consulta solicitada para ID: 25 via POST
+[2025-05-09 14:19:05] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-09 14:43:32] Consulta solicitada para ID: 25 via POST
+[2025-05-09 14:43:32] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-12 13:35:42] Consulta solicitada para ID: 26 via POST
+[2025-05-12 13:35:42] Dados retornados com sucesso para o veículo ID: 26
+[2025-05-14 19:31:34] Consulta solicitada para ID: 24 via POST
+[2025-05-14 19:31:34] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-19 17:57:25] Consulta solicitada para ID: 24 via POST
+[2025-05-19 17:57:25] Dados retornados com sucesso para o veículo ID: 24
+[2025-05-28 13:48:30] Consulta solicitada para ID: 25 via POST
+[2025-05-28 13:48:30] Dados retornados com sucesso para o veículo ID: 25
+[2025-05-28 19:09:51] Consulta solicitada para ID: 24 via POST
+[2025-05-28 19:09:51] Dados retornados com sucesso para o veículo ID: 24
+[2025-06-05 13:00:03] Consulta solicitada para ID: 25 via POST
+[2025-06-05 13:00:03] Dados retornados com sucesso para o veículo ID: 25
+[2025-06-09 08:50:34] Consulta solicitada para ID: 25 via POST
+[2025-06-09 08:50:34] Dados retornados com sucesso para o veículo ID: 25
+[2025-06-09 09:00:30] Consulta solicitada para ID: 27 via POST
+[2025-06-09 09:00:30] Dados retornados com sucesso para o veículo ID: 27
+[2025-06-09 09:03:09] Consulta solicitada para ID: 25 via POST
+[2025-06-09 09:03:09] Dados retornados com sucesso para o veículo ID: 25
+[2025-06-09 09:04:00] Consulta solicitada para ID: 27 via POST
+[2025-06-09 09:04:00] Dados retornados com sucesso para o veículo ID: 27
+[2025-06-17 17:42:42] Consulta solicitada para ID: 30 via POST
+[2025-06-17 17:42:42] Dados retornados com sucesso para o veículo ID: 30
+[2025-06-17 17:42:46] Consulta solicitada para ID: 30 via POST
+[2025-06-17 17:42:46] Dados retornados com sucesso para o veículo ID: 30
+[2025-06-17 17:43:09] Consulta solicitada para ID: 30 via POST
+[2025-06-17 17:43:09] Dados retornados com sucesso para o veículo ID: 30
+[2025-06-17 17:51:12] Consulta solicitada para ID: 30 via POST
+[2025-06-17 17:51:12] Dados retornados com sucesso para o veículo ID: 30
+[2025-06-17 17:51:35] Consulta solicitada para ID: 30 via POST
+[2025-06-17 17:51:35] Dados retornados com sucesso para o veículo ID: 30
+[2025-06-17 17:51:53] Consulta solicitada para ID: 30 via POST
+[2025-06-17 17:51:53] Dados retornados com sucesso para o veículo ID: 30
+[2025-06-18 19:43:54] Consulta solicitada para ID: 30 via POST
+[2025-06-18 19:43:54] Dados retornados com sucesso para o veículo ID: 30
+[2025-06-21 00:21:47] Consulta solicitada para ID: 30 via POST
+[2025-06-21 00:21:47] Dados retornados com sucesso para o veículo ID: 30
+[2025-06-27 10:54:43] Consulta solicitada para ID: 31 via POST
+[2025-06-27 10:54:43] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 10:59:20] Consulta solicitada para ID: 31 via POST
+[2025-06-27 10:59:20] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 10:59:30] Consulta solicitada para ID: 31 via POST
+[2025-06-27 10:59:30] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:01:59] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:01:59] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:07:15] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:07:15] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:08:46] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:08:46] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:08:53] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:08:53] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:23:21] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:23:21] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:30:58] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:30:58] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:32:32] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:32:32] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:33:12] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:33:12] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:34:25] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:34:25] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:35:05] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:35:05] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:35:19] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:35:19] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:35:35] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:35:35] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 11:35:52] Consulta solicitada para ID: 31 via POST
+[2025-06-27 11:35:52] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 15:36:30] Consulta solicitada para ID: 31 via POST
+[2025-06-27 15:36:30] Dados retornados com sucesso para o veículo ID: 31
+[2025-06-27 15:43:37] Consulta solicitada para ID: 31 via POST
+[2025-06-27 15:43:37] Dados retornados com sucesso para o veículo ID: 31
+[2025-07-02 11:21:06] Consulta solicitada para ID: 31 via POST
+[2025-07-02 11:21:06] Dados retornados com sucesso para o veículo ID: 31
+[2025-07-02 11:27:15] Consulta solicitada para ID: 31 via POST
+[2025-07-02 11:27:35] ID inválido recebido: []
+[2025-07-02 11:27:43] Consulta solicitada para ID: 31 via POST
+[2025-07-02 11:30:44] Consulta solicitada para ID: 31 via POST
+[2025-07-02 11:30:44] Dados retornados com sucesso para o veículo ID: 31
+[2025-07-02 11:33:25] Consulta solicitada para ID: 31 via POST
+[2025-07-02 11:33:25] Dados retornados com sucesso para o veículo ID: 31
+[2025-07-02 11:33:31] Consulta solicitada para ID: 34 via POST
+[2025-07-02 11:33:31] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-02 16:36:38] Consulta solicitada para ID: 35 via POST
+[2025-07-02 16:36:38] Dados retornados com sucesso para o veículo ID: 35
+[2025-07-02 16:39:51] Consulta solicitada para ID: 35 via POST
+[2025-07-02 16:39:51] Dados retornados com sucesso para o veículo ID: 35
+[2025-07-02 16:40:05] Consulta solicitada para ID: 35 via POST
+[2025-07-02 16:40:05] Dados retornados com sucesso para o veículo ID: 35
+[2025-07-02 16:41:13] Consulta solicitada para ID: 31 via POST
+[2025-07-02 16:41:13] Dados retornados com sucesso para o veículo ID: 31
+[2025-07-02 16:43:03] Consulta solicitada para ID: 34 via POST
+[2025-07-02 16:43:03] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-02 16:43:06] Consulta solicitada para ID: 34 via POST
+[2025-07-02 16:43:06] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-02 16:43:10] Consulta solicitada para ID: 35 via POST
+[2025-07-02 16:43:10] Dados retornados com sucesso para o veículo ID: 35
+[2025-07-02 16:43:26] Consulta solicitada para ID: 35 via POST
+[2025-07-02 16:43:26] Dados retornados com sucesso para o veículo ID: 35
+[2025-07-02 16:43:54] Consulta solicitada para ID: 34 via POST
+[2025-07-02 16:43:54] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-02 16:44:54] Consulta solicitada para ID: 34 via POST
+[2025-07-02 16:44:54] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-02 17:03:38] Consulta solicitada para ID: 34 via POST
+[2025-07-02 17:03:38] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-02 17:08:28] Consulta solicitada para ID: 35 via POST
+[2025-07-02 17:08:28] Dados retornados com sucesso para o veículo ID: 35
+[2025-07-02 17:08:53] Consulta solicitada para ID: 31 via POST
+[2025-07-02 17:08:53] Dados retornados com sucesso para o veículo ID: 31
+[2025-07-02 17:11:15] Consulta solicitada para ID: 35 via POST
+[2025-07-02 17:11:15] Dados retornados com sucesso para o veículo ID: 35
+[2025-07-02 17:13:01] Consulta solicitada para ID: 31 via POST
+[2025-07-02 17:13:01] Dados retornados com sucesso para o veículo ID: 31
+[2025-07-02 17:13:05] Consulta solicitada para ID: 34 via POST
+[2025-07-02 17:13:05] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-02 17:13:39] Consulta solicitada para ID: 31 via POST
+[2025-07-02 17:13:39] Dados retornados com sucesso para o veículo ID: 31
+[2025-07-02 17:14:07] Consulta solicitada para ID: 31 via POST
+[2025-07-02 17:14:07] Dados retornados com sucesso para o veículo ID: 31
+[2025-07-02 17:14:23] Consulta solicitada para ID: 31 via POST
+[2025-07-02 17:14:23] Dados retornados com sucesso para o veículo ID: 31
+[2025-07-02 17:21:00] Consulta solicitada para ID: 34 via POST
+[2025-07-02 17:21:00] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-03 13:23:53] Consulta solicitada para ID: 34 via POST
+[2025-07-03 13:23:53] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-03 14:42:44] Consulta solicitada para ID: 34 via POST
+[2025-07-03 14:42:44] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-03 15:16:34] Consulta solicitada para ID: 36 via POST
+[2025-07-03 15:16:34] Dados retornados com sucesso para o veículo ID: 36
+[2025-07-16 17:34:41] Consulta solicitada para ID: 34 via POST
+[2025-07-16 17:34:41] Consulta solicitada para ID: 34 via POST
+[2025-07-16 17:34:41] Consulta solicitada para ID: 34 via POST
+[2025-07-16 17:34:41] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-16 17:34:41] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-16 17:34:41] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-16 17:34:41] Consulta solicitada para ID: 34 via POST
+[2025-07-16 17:34:41] Dados retornados com sucesso para o veículo ID: 34
+[2025-07-17 08:39:09] Consulta solicitada para ID: 31 via POST
+[2025-07-17 08:39:09] Dados retornados com sucesso para o veículo ID: 31
+[2025-07-17 08:39:13] Consulta solicitada para ID: 31 via POST
+[2025-07-17 08:39:13] Dados retornados com sucesso para o veículo ID: 31
+[2025-07-17 08:39:16] Consulta solicitada para ID: 31 via POST
+[2025-07-17 08:39:16] Dados retornados com sucesso para o veículo ID: 31
+[2025-08-01 12:11:43] Consulta solicitada para ID: 31 via POST
+[2025-08-01 12:11:43] Dados retornados com sucesso para o veículo ID: 31
+[2025-08-01 12:15:00] Consulta solicitada para ID: 39 via POST
+[2025-08-01 12:15:00] Dados retornados com sucesso para o veículo ID: 39
+[2025-08-07 15:26:08] Consulta solicitada para ID: 34 via POST
+[2025-08-07 15:26:08] Dados retornados com sucesso para o veículo ID: 34

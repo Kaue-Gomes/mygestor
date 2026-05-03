@@ -1,0 +1,12 @@
+[2025-05-09 14:42:40] ID do veículo não informado ou inválido na requisição GET.
+[2025-05-09 14:42:54] Veículo ID 24 carregado com sucesso.
+[2025-05-09 15:05:07] ID do veículo não informado ou inválido na requisição GET.
+[2025-05-09 15:05:08] ID do veículo não informado ou inválido na requisição GET.
+[2025-05-09 15:05:26] ID do veículo não informado ou inválido na requisição GET.
+[2025-05-09 15:05:28] ID do veículo não informado ou inválido na requisição GET.
+[2025-05-09 15:06:04] ID do veículo não informado ou inválido na requisição GET.
+[2025-05-09 15:06:11] ID do veículo não informado ou inválido na requisição GET.
+[2025-05-09 15:06:16] ID do veículo não informado ou inválido na requisição GET.
+[2025-05-09 15:06:20] ID do veículo não informado ou inválido na requisição GET.
+[2025-05-09 15:06:23] ID do veículo não informado ou inválido na requisição GET.
+[2025-05-09 15:06:31] ID do veículo não informado ou inválido na requisição GET.
